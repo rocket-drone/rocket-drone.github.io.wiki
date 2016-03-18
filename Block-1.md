@@ -12,6 +12,9 @@ To build a small, agile platform for experimenting with autonomous indoor/outdoo
 
 > WOW This is a lot of equipment....
 
-<img src ="https://rocket-drone.github.io/images/lumenier-danaus-angle-top.jpg" height="48" width="48" >
+<img src ="https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/lumenier-danaus-angle-top.jpg" height="200" width="200" >
+<img src ="https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/lumenier-danaus-back.jpg" height="200" width="200" >
+<img src ="https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/lumenier-danaus-front.jpg" height="200" width="200" >
+
 
 
