@@ -21,7 +21,7 @@ The Rocket Drone project aims to recreate some of the Aerial Robots experiments 
 
 * [[Block 1]] - Airframe, Propulsion, Flight Control and Telemetry Integration.
 * [[Block 2]] - Indoor/Outdoor Position and Velocity Sensor Support.
-* [[Block 3]] - In-Flight Video Support.
+* [[Block 3]] - Video Telemetry Support.
 * [[Block 4]] - SLAM and Trajectory Planning Support.
 
 
