@@ -18,7 +18,7 @@ The Rocket Drone project aims to recreate some of the Aerial Robots experiments 
     - In-flight way-point identification
 
 ##### Design Plan
-Development will follow a 4 stage plan:
+
 * [[Block 1]] - Airframe, Propulsion, Flight Control and Telemetry Integration.
 * [[Block 2]] - Indoor/Outdoor Position and Velocity Sensor Support.
 * [[Block 3]] - In-Flight Video Support.
