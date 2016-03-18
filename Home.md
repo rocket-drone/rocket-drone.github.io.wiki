@@ -11,11 +11,11 @@ The Rocket Drone project aims to recreate some of the Aerial Robots experiments 
 * Agile - Less then 1Kg AUW (All Up Weight) with full autonomy at 5m/s.
 * Flight Time - Greater than 10 minutes.
 * Fully Autonomous
-    - On-board SLAM (Simultaneous Localization And Mapping) capable
-    - On-board Trajectory Planning
+    - On-board SLAM (Simultaneous Localization And Mapping).
+    - On-board Trajectory Planning.
 * User Guidance
-    - Laptop class ground station with real-time telemetry
-    - In-flight way-point identification
+    - Laptop class ground station with real-time telemetry.
+    - In-flight way-point identification.
 
 ##### Design Plan
 
