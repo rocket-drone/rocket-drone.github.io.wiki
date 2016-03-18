@@ -10,3 +10,8 @@ To build a small, agile platform for experimenting with autonomous indoor/outdoo
 * Position and Velocity Sensors
 * SLAM and Trajectory Planning Sensor/Compute Suite
 
+> WOW This is a lot of equipment....
+
+<img src ="https://rocket-drone.github.io/images/lumenier-danaus-angle-top.jpg" height="48" width="48" >
+
+
