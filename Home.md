@@ -8,8 +8,11 @@ The Rocket Drone project aims to recreate some of the Aerial Robots experiments 
 
 ##### Design Goals
 * Small - 250 Class Quad-copter.
-* Agile - Less then 1Kg AUW (All Up Weight) with full autonomy at 5m/s.
-* Flight Time - Greater than 10 minutes.
+* Agile 
+    - Less then 1Kg AUW (All Up Weight)
+    - Capable of sustained flight at greater than 5m/s.
+    - Minimum 2:1 Thrust to Weight ratio
+* Endurance - Greater than 10 minutes at hover.
 * Fully Autonomous
     - On-board SLAM (Simultaneous Localization And Mapping).
     - On-board Trajectory Planning.
