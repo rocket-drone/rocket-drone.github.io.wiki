@@ -1,4 +1,4 @@
-# Welcome to the Rocket Drone Wiki (I Fly)
+# Welcome to the Rocket Drone Wiki (I-Fly)
 
 ***
 *Building a small, agile, fully autonomous, user guided, aerial robot capable of indoor/outdoor environmental mapping and exploration.*
