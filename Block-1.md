@@ -10,11 +10,19 @@ To build a small, agile platform for experimenting with autonomous indoor/outdoo
 * Position and Velocity Sensors
 * SLAM and Trajectory Planning Sensor/Compute Suite
 
-> WOW This is a lot of equipment....
+> WOW This is a lot of equipment, No way....
 
+#### Airframe
+
+Since we want small (250mm class Quad-Rotor) indoor/outdoor platform a propeller protect system seems in-on
 <img src ="https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/lumenier-danaus-angle-top.jpg" height="200" width="200" >
 <img src ="https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/lumenier-danaus-back.jpg" height="200" width="200" >
 <img src ="https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/lumenier-danaus-front.jpg" height="200" width="200" >
 
+#### Propulsion
+
+#### Flight Control
+
+#### Telemetry
 
 
