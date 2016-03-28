@@ -14,7 +14,8 @@ To build a small, agile platform for experimenting with autonomous indoor/outdoo
 
 #### Airframe
 
-Since we want small (250mm class Quad-Rotor) indoor/outdoor platform a propeller protect system seems in-on
+Since we want small (250mm class Quad-Rotor) indoor/outdoor platform a propeller protect system 
+
 <img src ="https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/lumenier-danaus-angle-top.jpg" height="200" width="200" >
 <img src ="https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/lumenier-danaus-back.jpg" height="200" width="200" >
 <img src ="https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/lumenier-danaus-front.jpg" height="200" width="200" >
@@ -27,9 +28,11 @@ Since we want small (250mm class Quad-Rotor) indoor/outdoor platform a propeller
 
 #### Analysis
 
+Below is a base analysis of the Block-1 configuration. _**Note this is incomplete at this point.**_
+
 ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1-RX1806-14-2300-setup.png)
 
 ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1-RX1806-14-2300-graph.png)
 
 
-[ECALC](http://www.ecalc.ch/xcoptercalc.php?ecalc&lang=en&cooling=good&rotornumber=4&config=flat&frame=400&tiltlimit=90&weight=208&calc=sum&elevation=500&airtemp=25&qnh=1013&batteries=0&battcap=3500&battri=0.0033&battv=3.7&battccont=30&battcmax=90&battweight=70&chargestate=0&s=3&p=1&battdisc=0.85&esc=0&esccont=20&escmax=30&escri=0.01&escweight=8&motor=lumenier&type=101|rx1806-14**&gear=1&propeller=gemfan&diameter=5&pitch=3&blades=3&project=RD-B1)
+[Paramterize eCalc setup](http://www.ecalc.ch/xcoptercalc.php?ecalc&lang=en&cooling=good&rotornumber=4&config=flat&frame=400&tiltlimit=90&weight=208&calc=sum&elevation=500&airtemp=25&qnh=1013&batteries=0&battcap=3500&battri=0.0033&battv=3.7&battccont=30&battcmax=90&battweight=70&chargestate=0&s=3&p=1&battdisc=0.85&esc=0&esccont=20&escmax=30&escri=0.01&escweight=8&motor=lumenier&type=101|rx1806-14**&gear=1&propeller=gemfan&diameter=5&pitch=3&blades=3&project=RD-B1)
