@@ -22,6 +22,8 @@ Since we want small (250mm class Quad-Rotor) indoor/outdoor platform a propeller
 
 #### Propulsion
 
+[DYI Lithium-Ion Battery Pack](http://www.instructables.com/id/DIY-Battery-Pack-for-Quadcopter-recycling-18650-ce/?ALLSTEPS)
+
 #### Flight Control
 
 #### Telemetry
