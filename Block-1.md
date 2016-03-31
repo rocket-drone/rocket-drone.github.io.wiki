@@ -25,7 +25,7 @@ RB-B1A testing will determine baseline:
 * Max Hover Time: Accuracy limited by manual flight control.
 * Max Vertical Climb Rate: Accuracy limited by manual flight control.
 
-#### Airframe
+### Airframe
 
 Since we want a small (250mm class Quad-Rotor) indoor/outdoor platform, a propeller/human/house protection system seems like a good idea. Propeller protection is integrated into the [Lumenier Danaus](http://www.lumenier.com/products/multirotors/danaus) airframe.
 
@@ -41,7 +41,14 @@ According the Lumenier the Danaus:
 
 Given all the electronics need for indoor/outdoor flight RB-B[1-4] will likely have a much higher AUW with a matching decrease in flight time and agility.  Determining the Block-1 MFW is a key goal of the initial development efforts.
 
-#### Propulsion
+### Propulsion
+
+#### Motors
+
+#### Electronic Speed Control (ESC)
+
+#### Battery
+
 
 [Custom Battery Design](http://scriptasylum.com/rc_speed/lipo.html)
 
@@ -49,11 +56,11 @@ Given all the electronics need for indoor/outdoor flight RB-B[1-4] will likely h
 
 [DYI Lithium-Ion Battery Pack](http://www.instructables.com/id/DIY-Battery-Pack-for-Quadcopter-recycling-18650-ce/?ALLSTEPS)
 
-#### Flight Control
+### Flight Control
 
-#### Telemetry
+### Telemetry
 
-#### Analysis
+### Analysis
 
 Below is a base analysis of the Block-1 configuration. _**Note this is incomplete at this point.**_
 
