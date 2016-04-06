@@ -47,20 +47,22 @@ Propulsion Subsystem design is an iterative process balancing payload lift capab
 
 #### Propellers
 
-The Danaus airframe is a 250 class mini quad-rotor airframe capable of swinging up to a 5" propeller. Generally with other things being equal (i.e. size, pitch, air foil, material) 3 blade propellers generate more thrust with less efficiency than to 2 blade propellers. Two and three blade propellers from three manufactures will be analysed with [xCalc](http://www.ecalc.ch/xcoptercalc.php?ecalc&lang=en):
+The Danaus airframe is a 250 class mini quad-rotor airframe capable of swinging up to a 5" propeller. Generally with other things being equal (i.e. size, pitch, air foil, material) 3 blade propellers generate more thrust with less efficiency than to 2 blade propellers. Two and three blade propellers from three manufactures will be analyzed with [xCalc](http://www.ecalc.ch/xcoptercalc.php?ecalc&lang=en):
 
 Results for [Propeller Analysis Model Setup](Propeller Model Setup) for Hover State:
 
-| Manufacturer | Size | Pitch | Blades | Current(A) | Specific Thrust (g/W) | Time (Min) |
-| ------------ |:----:|:-----:|:------:| ---------- | ---------------------:| ----------:|
-| Gemfan       |   5  |   3   |    2   |       3.97 |                     4 |        9.6 |
-| Gemfan       |   5  |   3   |    3   |       3.78 |                   4.2 |       10.1 |
-| HQ           |   5  |   3   |    2   |       4.29 |                  3.71 |        8.9 |
-| HQ           |   5  |   3   |    3   |       4.09 |                  3.89 |        9.3 |
-| GWS          |   5  |   3   |    2   |       3.42 |                  4.64 |       11.2 |
-| GWS          |   5  |   3   |    3   |       3.25 |                  4.87 |       11.8 |
+| Manufacturer | Size | Pitch | Blades | Current(A) | Specific Thrust (g/Watt) | Time (Min) |
+| ------------ |:----:|:-----:|:------:| ---------- | -------------------------:| ----------:|
+| Gemfan       |   5  |   3   |    2   |       3.97 |                         4 |        9.6 |
+| Gemfan       |   5  |   3   |    3   |       3.78 |                       4.2 |       10.1 |
+| HQ           |   5  |   3   |    2   |       4.29 |                      3.71 |        8.9 |
+| HQ           |   5  |   3   |    3   |       4.09 |                      3.89 |        9.3 |
+| GWS          |   5  |   3   |    2   |       3.42 |                      4.64 |       11.2 |
+| GWS          |   5  |   3   |    3   |       3.25 |                      4.87 |       11.8 |
 
 [Raw Results for xCalc Propeller Analysis(CVS)](https://github.com/rocket-drone/rocket-drone.github.io/raw/master/docs/eCalc-Propeller.csv)
+
+The GWS 5x3x3 propeller has the least current draw and highest [Specific Thrust]() leading to the longest flight time at hover.
 
 #### Motors
 
