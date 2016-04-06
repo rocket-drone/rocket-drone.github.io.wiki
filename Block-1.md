@@ -54,6 +54,7 @@ The follow model setup will be used:
 General: 
 * Model Weight: 208g
 * Frame Size: 250mm
+
 Battery:
 * Type: Generic LiPo
 * Capacity: 3000mAH
