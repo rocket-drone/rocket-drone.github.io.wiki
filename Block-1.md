@@ -85,7 +85,7 @@ Results for xCalc Hover State:
 
 [Raw Propeller Analysis(CVS)](https://github.com/rocket-drone/rocket-drone.github.io/raw/master/docs/eCalc-Propeller.csv)
 
-[xCalc Propeller Analysis](http://www.ecalc.ch/xcoptercalc.php?ecalc&lang=en&cooling=good&rotornumber=4&config=flat&frame=250&tiltlimit=90&weight=208&calc=sum&elevation=500&airtemp=25&qnh=1013&batteries=0&battcap=3000&battri=0.0037&battv=3.6&battccont=10&battcmax=20&battweight=50&chargestate=0&s=3&p=2&battdisc=0.85&esc=max_20a&motor=kdedirect&type=61|kde1806xf-2350&gear=1&propeller=gws&diameter=5&pitch=3&blades=3&project=RD-B1)
+[xCalc Propeller Analysis](http://www.ecalc.ch/xcoptercalc.php?ecalc&lang=en&cooling=good&rotornumber=4&config=flat&frame=250&tiltlimit=90&weight=208&calc=sum&elevation=500&airtemp=25&qnh=1013&batteries=lipo_3000mah_-_65/100c&chargestate=0&s=3&p=1&battdisc=0.85&esc=max_20a&motor=lumenier&type=101|rx1806-14**&gear=1&propeller=gws&diameter=5&pitch=3&blades=3&project=RD-B1)
 
 #### Motors
 
