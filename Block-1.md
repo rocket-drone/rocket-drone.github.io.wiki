@@ -25,7 +25,7 @@ RB-B1A testing will determine baseline:
 * Max Hover Time: Accuracy limited by manual flight control.
 * Max Vertical Climb Rate: Accuracy limited by manual flight control.
 
-### Airframe
+### Airframe Subsystem
 
 Since we want a small (250mm class Quad-Rotor) indoor/outdoor platform, a propeller/human/house protection system seems like a good idea. Propeller protection is integrated into the [Lumenier Danaus](http://www.lumenier.com/products/multirotors/danaus) airframe.
 
@@ -41,14 +41,55 @@ According the Lumenier the Danaus:
 
 Given all the electronics need for indoor/outdoor flight RB-B[1-4] will likely have a much higher AUW with a matching decrease in flight time and agility.  Determining the Block-1 MFW is a key goal of the initial development efforts.
 
-### Propulsion
+### Propulsion Subsystem
+
+Propulsion Subsystem design is an iterative process balancing payload lift capability verses flight time.  [xCalc](http://www.ecalc.ch/xcoptercalc.php?ecalc&lang=en) to analyse and optimize the propulsion subsystem.  The initial analysis will only include the weight of the airframe and propulsion subsystems.  This will be enhanced as the Block-1 design progresses.
+
+#### Propellers
+
+The Danaus airframe is a 250 class mini quad-rotor airframe capable of swinging up to a 5" propeller. Generally with other things being equal (i.e. size, pitch, air foil, material) 3 blade propellers generate more thrust with less efficiency than to 2 blade propellers. Two and three blade propellers from three manufactures will be analysed with [xCalc](http://www.ecalc.ch/xcoptercalc.php?ecalc&lang=en):
+
+The follow model setup will be used:
+
+General: 
+* Model Weight: 208g
+* Frame Size: 250mm
+Battery:
+* Type: Generic LiPo
+* Capacity: 3000mAH
+* Discharge Rate: 65C/100C
+* Configuration: 3S1P
+* Weight: 84g per cell
+
+Controller:
+* Type: Generic
+* Current: 20A/20A
+* Weight: 25g
+
+Motor:
+* Manufacture: Lumenier
+* Model: RX1806-14
+* Kv: 2300
+* Weight: 22g
+
+Results for xCalc Hover State:
+
+| Manufacturer | Size | Pitch | Blades | Current(A) | Specific Thrust (g/W) | Time (Min) |
+| ------------ |:----:|:-----:|:------:| ---------- | ---------------------:| ----------:|
+| Gemfan       |   5  |   3   |    2   |       3.97 |                     4 |        9.6 |
+| Gemfan       |   5  |   3   |    3   |       3.78 |                   4.2 |       10.1 |
+| HQ           |   5  |   3   |    2   |       4.29 |                  3.71 |        8.9 |
+| HQ           |   5  |   3   |    3   |       4.09 |                  3.89 |        9.3 |
+| GWS          |   5  |   3   |    2   |       3.42 |                  4.64 |       11.2 |
+| GWS          |   5  |   3   |    3   |       3.25 |                  4.87 |       11.8 |
+
 
 #### Motors
 
 #### Electronic Speed Control (ESC)
 
 #### Battery
-
+[Battery Technology Review](http://dronesarefun.com/BatteriesForUAV.html)
 
 [Custom Battery Design](http://scriptasylum.com/rc_speed/lipo.html)
 
@@ -56,9 +97,11 @@ Given all the electronics need for indoor/outdoor flight RB-B[1-4] will likely h
 
 [DYI Lithium-Ion Battery Pack](http://www.instructables.com/id/DIY-Battery-Pack-for-Quadcopter-recycling-18650-ce/?ALLSTEPS)
 
-### Flight Control
+### Flight Control Subsystem
 
-### Telemetry
+### Telemetry Subsystem
+
+### Ground Station Subsystem
 
 ### Analysis
 
