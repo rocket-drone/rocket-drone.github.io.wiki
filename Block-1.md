@@ -49,6 +49,8 @@ Propulsion Subsystem design is an iterative process balancing payload lift capab
 
 The Danaus airframe is a 250 class mini quad-rotor airframe capable of swinging up to a 5" propeller. Generally with other things being equal (i.e. size, pitch, air foil, material) 3 blade propellers generate more thrust with less efficiency than to 2 blade propellers. Two and three blade propellers from three manufactures will be analysed with [xCalc](http://www.ecalc.ch/xcoptercalc.php?ecalc&lang=en):
 
+[Propeller Analysis Model Setup](propeller-model-setup)
+
 The follow model setup will be used:
 
 General: 
