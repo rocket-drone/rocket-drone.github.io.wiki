@@ -62,7 +62,7 @@ Results for [Propeller Analysis Model Setup](Propeller Model Setup) for Hover St
 
 [Raw Results for xCalc Propeller Analysis(CVS)](https://github.com/rocket-drone/rocket-drone.github.io/raw/master/docs/eCalc-Propeller.csv)
 
-The GWS 5x3x3 propeller has the least current draw and highest [Specific Thrust]() leading to the longest flight time at hover.
+The GWS 5x3x3 propeller has the least current draw and highest [Specific Thrust]() leading to the longest flight time at hover.  Also available are a set of Gemfan 5x3x3 Carbon Fiber which may perform better than the GWS 5x3x3.  xCalc does not have the Gemfan CF propellers so performance with need to be tested.
 
 #### Motors
 
