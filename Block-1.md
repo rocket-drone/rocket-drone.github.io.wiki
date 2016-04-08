@@ -60,7 +60,7 @@ Results for [Propeller Analysis Model Setup](Propeller Model Setup) for Hover St
 | GWS          |   5  |   3   |    2   |       3.42 |                     4.64 |       11.2 |
 | GWS          |   5  |   3   |    3   |       3.25 |                     4.87 |       11.8 |
 
-[Raw Results for xCalc Propeller Analysis(CVS)](https://docs.google.com/spreadsheets/d/1gD4S28RZINeoDcvcg_QqSOEAuMKxMaoTsA9MZ7FGaLU/edit?usp=sharing)
+[Raw Results for xCalc Propeller Analysis](https://docs.google.com/spreadsheets/d/1gD4S28RZINeoDcvcg_QqSOEAuMKxMaoTsA9MZ7FGaLU/edit?usp=sharing)
 
 The GWS 5x3x3 propeller has the least current draw and highest [Specific Thrust]() leading to the longest flight time at hover.  Also available are a set of Gemfan 5x3x3 Carbon Fiber which may perform better than the GWS 5x3x3.  xCalc does not have the Gemfan CF propellers so performance with need to be tested.
 
@@ -91,6 +91,7 @@ Selecting from the xCalc motor database sorted by weight and selecting four moto
 
 Results for [Motor Analysis Model Setup](Motor Model Setup) for Hover State:
 
+[Raw Results for xCalc Motor Analysis](https://docs.google.com/spreadsheets/d/1_zx3IYaeFOZLPAejmVY-HBsBRfYzGMefDbJt7bSFLEE/edit?usp=sharing)
 
 #### Electronic Speed Control (ESC)
 
