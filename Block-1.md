@@ -89,6 +89,9 @@ Selecting from the xCalc motor database sorted by weight and selecting four moto
 | Weight*      |            18g |         22g |     20.5g |       21g |
 **Unclear which weights include wire and bullet connectors*
 
+Results for [Motor Analysis Model Setup](Motor Model Setup) for Hover State:
+
+https://docs.google.com/spreadsheets/d/1gD4S28RZINeoDcvcg_QqSOEAuMKxMaoTsA9MZ7FGaLU/edit?usp=sharing
 
 #### Electronic Speed Control (ESC)
 
