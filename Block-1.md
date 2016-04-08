@@ -52,13 +52,13 @@ The Danaus airframe is a 250 class mini quad-rotor airframe capable of swinging 
 Results for [Propeller Analysis Model Setup](Propeller Model Setup) for Hover State:
 
 | Manufacturer | Size | Pitch | Blades | Current(A) | Specific Thrust (g/Watt) | Time (Min) |
-| ------------ |:----:|:-----:|:------:| ---------- | -------------------------:| ----------:|
-| Gemfan       |   5  |   3   |    2   |       3.97 |                         4 |        9.6 |
-| Gemfan       |   5  |   3   |    3   |       3.78 |                       4.2 |       10.1 |
-| HQ           |   5  |   3   |    2   |       4.29 |                      3.71 |        8.9 |
-| HQ           |   5  |   3   |    3   |       4.09 |                      3.89 |        9.3 |
-| GWS          |   5  |   3   |    2   |       3.42 |                      4.64 |       11.2 |
-| GWS          |   5  |   3   |    3   |       3.25 |                      4.87 |       11.8 |
+| ------------ |:----:|:-----:|:------:| ---------- | ------------------------:| ----------:|
+| Gemfan       |   5  |   3   |    2   |       3.97 |                        4 |        9.6 |
+| Gemfan       |   5  |   3   |    3   |       3.78 |                      4.2 |       10.1 |
+| HQ           |   5  |   3   |    2   |       4.29 |                     3.71 |        8.9 |
+| HQ           |   5  |   3   |    3   |       4.09 |                     3.89 |        9.3 |
+| GWS          |   5  |   3   |    2   |       3.42 |                     4.64 |       11.2 |
+| GWS          |   5  |   3   |    3   |       3.25 |                     4.87 |       11.8 |
 
 [Raw Results for xCalc Propeller Analysis(CVS)](https://github.com/rocket-drone/rocket-drone.github.io/raw/master/docs/eCalc-Propeller.csv)
 
@@ -78,6 +78,17 @@ Selecting from the xCalc motor database sorted by weight and selecting four moto
 3. Lumenier: [RX1806-14](http://www.getfpv.com/lumenier-rx1806-14-2300kv-motor.html)
 4. SunnySky: [X1806S-2300](http://www.rcsunnysky.com/html/2014/xsseries_1016/32.html)
 5. Xnova: [1806-2300](http://www.espritmodel.com/xnova-multi-rotor-fpv-supersonic-racing-1806-2300-series-brushless-motor-combo.aspx)
+
+| Manufacturer | KDEDirect | Lumenier    | SunnySky  | Xnova     |
+| ------------ | --------- | -------- | -------- | ----- |
+| Model        | [KDE1806XF-2350](https://www.kdedirect.com/products/kde1806xf-2350) | [RX1806-14](http://www.getfpv.com/lumenier-rx1806-14-2300kv-motor.html) | [X1806S-2300](http://www.rcsunnysky.com/html/2014/xsseries_1016/32.html) | [1806-2300](http://www.espritmodel.com/xnova-multi-rotor-fpv-supersonic-racing-1806-2300-series-brushless-motor-combo.aspx) | 
+| Kv           |      2350 |        2300 |      2300 |      2300 |
+| Max Cont. A  |  18A/180s |     13A/60s |   12A/20S |        NA |
+| Max Cont. W  | 265W/180s |    165W/60S |   170W/NA |        NA |
+| Io A         |  0.4A@10V | 0.58A/12.6V |  0.6A@10V |   0.7A/NA |
+| Rm           | 0.117 Ohm |   0.260 Ohm | 0.244 Ohm | 0.120 Ohm |
+| Weight       |       26g |         22g |     20.5g |       21g |
+|
 
 
 #### Electronic Speed Control (ESC)
