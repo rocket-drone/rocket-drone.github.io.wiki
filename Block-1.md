@@ -66,6 +66,19 @@ The GWS 5x3x3 propeller has the least current draw and highest [Specific Thrust]
 
 #### Motors
 
+Now to the meat of the problem, selecting a **motor**?  xCalc's Prop-Kv-Wizard with 5x3x3 propeller and projected AUW of 692g recommends the following specifications:
+
+    Kv: 2060 to 2970 rpm/V
+    Motor Power of 135 to 230 Watts
+    ESC Current Sink: 15 to 25 Amps
+
+Selecting from the xCalc motor database sorted by weight following motor's will be analyzed:
+
+1. KDEDirect: [KDE1806XF-2350](https://www.kdedirect.com/products/kde1806xf-2350)
+2. Cobra: CM-1806/30
+3. Lumenier: RX1806-14
+
+
 #### Electronic Speed Control (ESC)
 
 #### Battery
