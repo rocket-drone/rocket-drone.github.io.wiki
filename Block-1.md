@@ -102,9 +102,9 @@ Results for [Motor Analysis Model Setup](Motor Model Setup) for Hover State:
 
 Clearly the KD1806XF-2350 has the best specification and modeled performance. The Xnova is a close second, but there is missing information available on the web.  Unfortunately (*due to brain-dead purchases) the Lumenier RX1806-14 will be used for the Block-1A build and the use of the KDE Direct motor will be deferred until Block-1B.
 
-#### Electronic Speed Control (ESC)
-
 #### Battery
+
+
 [Battery Technology Review](http://dronesarefun.com/BatteriesForUAV.html)
 
 [Custom Battery Design](http://scriptasylum.com/rc_speed/lipo.html)
@@ -112,6 +112,9 @@ Clearly the KD1806XF-2350 has the best specification and modeled performance. Th
 [Source for LG 18650 HG2 Batteries](http://www.batteryspace.com/lg-lithium-18650-rechargeable-cell-3-6v-3000mah-10-8wh-20a-rate---lg-18650hg2---iec-un38-3-passed.aspx)
 
 [DYI Lithium-Ion Battery Pack](http://www.instructables.com/id/DIY-Battery-Pack-for-Quadcopter-recycling-18650-ce/?ALLSTEPS)
+
+
+#### Electronic Speed Control (ESC)
 
 ### Flight Control Subsystem
 
