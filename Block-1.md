@@ -92,13 +92,15 @@ Selecting from the xCalc motor database sorted by weight and selecting four moto
 Results for [Motor Analysis Model Setup](Motor Model Setup) for Hover State:
 
 | Model          | Current(A) | Power(Watt) | Specific Thrust (g/Watt) | Time (Min) |
-| -------------- | ----------:| -----------:| ------------------------ | ----------:|
+| -------------- | ----------:| -----------:| ------------------------:| ----------:|
 | KDE1806XF-2350 |      11.08 |       123.0 |                     5.56 |       13.8 |
 | RX1806-14      |      13.01 |       144.5 |                     4.87 |       11.8 |
 | X1806S-2300    |      12.78 |       141.9 |                     4.91 |       12.0 |
 | 1806-2300      |      11.55 |       128.2 |                     5.44 |       13.3 |
 
 [Raw Results for xCalc Motor Analysis](https://docs.google.com/spreadsheets/d/1_zx3IYaeFOZLPAejmVY-HBsBRfYzGMefDbJt7bSFLEE/edit?usp=sharing)
+
+Clearly the KD1806XF-2350 has the best specification and modeled performance. The Xnova is a close second, but there is missing information available on the web.  Unfortunately (*due to brain-dead purchases) the Lumenier RX1806-14 will be used for the Block-1A build and the use of the KDE Direct motor will be deferred until Block-1B.
 
 #### Electronic Speed Control (ESC)
 
