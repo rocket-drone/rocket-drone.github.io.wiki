@@ -72,11 +72,12 @@ Now to the meat of the problem, selecting a **motor**?  xCalc's Prop-Kv-Wizard w
     Motor Power of 135 to 230 Watts
     ESC Current Sink: 15 to 25 Amps
 
-Selecting from the xCalc motor database sorted by weight following motor's will be analyzed:
+Selecting from the xCalc motor database sorted by weight and selecting four motors with highest input power the following will be analyzed:
 
 1. KDEDirect: [KDE1806XF-2350](https://www.kdedirect.com/products/kde1806xf-2350)
-2. Cobra: CM-1806/30
-3. Lumenier: RX1806-14
+3. Lumenier: [RX1806-14](http://www.getfpv.com/lumenier-rx1806-14-2300kv-motor.html)
+4. SunnySky: [X1806S-2300](http://www.rcsunnysky.com/html/2014/xsseries_1016/32.html)
+5. Xnova: [1806-2300](http://www.espritmodel.com/xnova-multi-rotor-fpv-supersonic-racing-1806-2300-series-brushless-motor-combo.aspxhttp://www.espritmodel.com/xnova-multi-rotor-fpv-supersonic-racing-1806-2300-series-brushless-motor-combo.aspx)
 
 
 #### Electronic Speed Control (ESC)
