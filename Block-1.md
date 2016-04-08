@@ -77,7 +77,7 @@ Selecting from the xCalc motor database sorted by weight and selecting four moto
 1. KDEDirect: [KDE1806XF-2350](https://www.kdedirect.com/products/kde1806xf-2350)
 3. Lumenier: [RX1806-14](http://www.getfpv.com/lumenier-rx1806-14-2300kv-motor.html)
 4. SunnySky: [X1806S-2300](http://www.rcsunnysky.com/html/2014/xsseries_1016/32.html)
-5. Xnova: [1806-2300](http://www.espritmodel.com/xnova-multi-rotor-fpv-supersonic-racing-1806-2300-series-brushless-motor-combo.aspxhttp://www.espritmodel.com/xnova-multi-rotor-fpv-supersonic-racing-1806-2300-series-brushless-motor-combo.aspx)
+5. Xnova: [1806-2300](http://www.espritmodel.com/xnova-multi-rotor-fpv-supersonic-racing-1806-2300-series-brushless-motor-combo.aspx)
 
 
 #### Electronic Speed Control (ESC)
