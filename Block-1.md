@@ -104,8 +104,9 @@ Clearly the KD1806XF-2350 has the best specification and modeled performance. Th
 
 #### Battery
 
-
 [Battery Technology Review](http://dronesarefun.com/BatteriesForUAV.html)
+
+| [![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/battery-cell-energy-density.jpg =20x20)](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/battery-cell-energy-density.jpg) | [![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/battery-comparison-energy-density.jpg =20x20)](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/battery-comparison-energy-density.jpg) |
 
 [Custom Battery Design](http://scriptasylum.com/rc_speed/lipo.html)
 
