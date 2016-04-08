@@ -100,13 +100,17 @@ Results for [Motor Analysis Model Setup](Motor Model Setup) for Hover State:
 
 [Raw Results for xCalc Motor Analysis](https://docs.google.com/spreadsheets/d/1_zx3IYaeFOZLPAejmVY-HBsBRfYzGMefDbJt7bSFLEE/edit?usp=sharing)
 
-Clearly the KD1806XF-2350 has the best specification and modeled performance. The Xnova is a close second, but there is missing information available on the web.  Unfortunately (*due to brain-dead purchases) the Lumenier RX1806-14 will be used for the Block-1A build and the use of the KDE Direct motor will be deferred until Block-1B.
+Clearly the KD1806XF-2350 has the best specification and modeled performance. The Xnova is a close second, but there is missing information available on the web.  Unfortunately (*due to brain-dead purchases*) the Lumenier RX1806-14 will be used for the Block-1A build and the use of the KDE Direct motor will be deferred until Block-1B.
 
 #### Battery
 
+For a quick review of current battery technology:
+
 [Battery Technology Review](http://dronesarefun.com/BatteriesForUAV.html)
 
-| [![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/battery-cell-energy-density.jpg =20x20)](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/battery-cell-energy-density.jpg) | [![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/battery-comparison-energy-density.jpg =20x20)](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/battery-comparison-energy-density.jpg) |
+[![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/battery-comparison-energy-density.jpg)](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/battery-comparison-energy-density.jpg)
+
+ 
 
 [Custom Battery Design](http://scriptasylum.com/rc_speed/lipo.html)
 
