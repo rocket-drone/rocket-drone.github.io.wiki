@@ -100,7 +100,7 @@ Results for [Motor Analysis Model Setup](Motor Model Setup) for Hover State:
 
 [Raw Results for xCalc Motor Analysis](https://docs.google.com/spreadsheets/d/1_zx3IYaeFOZLPAejmVY-HBsBRfYzGMefDbJt7bSFLEE/edit?usp=sharing)
 
-Clearly the KD1806XF-2350 has the best specification and modeled performance. The Xnova is a close second, but there is missing information available on the web.  Unfortunately (*due to brain-dead purchases*) the Lumenier RX1806-14 will be used for the Block-1A build and the use of the KDE Direct motor will be deferred until Block-1B.
+Clearly the KD1806XF-2350 has the best specification and modeled performance. The Xnova is a close second, but there is missing information available on the web.  Unfortunately (*due to brain-dead purchases*) the Lumenier RX1806-14 will be used for the Block-1A build and the use of the KDE1806XF-2350 will be deferred until Block-1B.
 
 #### Battery
 
@@ -109,6 +109,25 @@ For a quick review of current battery technology:
 [Battery Technology Review](http://dronesarefun.com/BatteriesForUAV.html)
 
 [![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/battery-comparison-energy-density.jpg)](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/battery-comparison-energy-density.jpg)
+
+The RD-B1 propeller/motor configuration has an estimated (assuming xCalc 65C/100 generic battery) hover and maximum current consumption:
+
+| Motor/Battery Configuration |         3S1P* |        4S1P* |
+| --------------------------- | -------------:| ------------:|
+| RX1806-14                   |               |              |
+|     Hover                   |        13.10A |       11.84A |
+|     Max                     |        36.75A |  Out of Spec |
+| KDE1806XF-2350              |               |              |
+|     Hover                   |        11.08A |       10.08A |
+|     Max                     |        46.93A |        72.6A |
+**These number are sensitive to the weight which is a function discharge C rate.
+
+From this, battery packs in the 30C/45C range for 3S1P configuration and 45C/80C for the 4S1P configuration should be optimal.
+
+
+
+
+ 
 
  
 
