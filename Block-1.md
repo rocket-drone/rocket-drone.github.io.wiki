@@ -110,7 +110,7 @@ For a quick review of current battery technology:
 
 [![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/battery-comparison-energy-density.jpg)](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/battery-comparison-energy-density.jpg)
 
-The RD-B1 propeller/motor configuration has an estimated (assuming xCalc 65C/100 generic battery) hover and maximum current consumption:
+The RD-B1 propeller/motor configuration has an estimated (assuming xCalc 65C/100 generic LiPo battery) hover and maximum current consumption:
 
 | Motor/Battery Configuration |         3S1P* |        4S1P* |
 | --------------------------- | -------------:| ------------:|
@@ -120,9 +120,27 @@ The RD-B1 propeller/motor configuration has an estimated (assuming xCalc 65C/100
 | KDE1806XF-2350              |               |              |
 |     Hover                   |        11.08A |       10.08A |
 |     Max                     |        46.93A |        72.6A |
-**These number are sensitive to the weight which is a function discharge C rate.
+**These number are sensitive to the weight which is a function of the discharge C rate.*
 
-From this, battery packs in the 30C/45C range for 3S1P configuration and 45C/80C for the 4S1P configuration should be optimal.
+From this, battery packs in the 30C/45C range for 3S1P configuration and 45C/80C for the 4S1P configuration should be optimal.  The reminder of this analysis will focus on the 3SxP configuration deferring the 4SxP until the Block-1B build replacing the RX1806-14 motor with the KDE1806-2350 motor.
+
+Scouring the Internet uncovered the following 3S1P batteries (ok, the some random selection):
+
+http://www.maxamps.com/proddetail.php?prod=Lipo-3250-111-Pack
+
+http://www.hobbyking.com/hobbyking/store/__9466__Turnigy_3600mAh_3S_20C_Lipo_Pack.html
+
+http://www.hobbyking.com/hobbyking/store/__21355__ZIPPY_Compact_3700mAh_3S_25C_Lipo_Pack.html
+
+https://www.commonsenserc.com/product_info.php?cPath=37_199&products_id=5888
+
+Lithium Ion
+
+http://www.batteryspace.com/lg-lithium-18650-rechargeable-cell-3-6v-3000mah-10-8wh-20a-rate---lg-18650hg2---iec-un38-3-passed.aspx
+
+ 
+
+
 
 
 
