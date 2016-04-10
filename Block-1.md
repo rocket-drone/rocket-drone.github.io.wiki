@@ -115,11 +115,11 @@ The RD-B1 propeller/motor configuration has an estimated (assuming xCalc 65C/100
 | Motor/Battery Configuration |         3S1P* |        4S1P* |
 | --------------------------- | -------------:| ------------:|
 | RX1806-14                   |               |              |
-|     Hover                   |        13.10A |       11.84A |
-|     Max                     |        36.75A |  Out of Spec |
+| - Hover                     |        13.10A |       11.84A |
+| - Max                       |        36.75A |  Out of Spec |
 | KDE1806XF-2350              |               |              |
-|     Hover                   |        11.08A |       10.08A |
-|     Max                     |        46.93A |        72.6A |
+| - Hover                     |        11.08A |       10.08A |
+| - Max                       |        46.93A |        72.6A |
 **These number are sensitive to the weight which is a function of the discharge C rate.*
 
 From this, battery packs in the 30C/45C range for 3S1P configuration and 45C/80C for the 4S1P configuration should be optimal.  The reminder of this analysis will focus on the 3SxP configuration deferring the 4SxP until the Block-1B build replacing the RX1806-14 motor with the KDE1806-2350 motor.
