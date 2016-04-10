@@ -25,8 +25,6 @@ RB-B1A testing will determine baseline:
 * Max Hover Time: Accuracy limited by manual flight control.
 * Max Vertical Climb Rate: Accuracy limited by manual flight control.
 
-[Block 1 - Design](Block 1 - Design)
-
 ### Airframe Subsystem
 
 Since we want a small (250mm class Quad-Rotor) indoor/outdoor platform, a propeller/human/house protection system seems like a good idea. Propeller protection is integrated into the [Lumenier Danaus](http://www.lumenier.com/products/multirotors/danaus) airframe.
