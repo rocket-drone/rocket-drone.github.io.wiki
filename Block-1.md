@@ -172,18 +172,18 @@ From previous [Motor Analysis Model Setup](Motor Model Setup) on a per motor bas
 
 Indicates a 20A ESC should accommodate both the Block-1A and Block-1B propulsion subsystem. The [Lumenier Mini 20A ESC w/ SimonK AutoShot, 5V/1A BEC (2-4s)](http://www.getfpv.com/electronics/electronic-speed-controllers-esc/lumenier-mini-20a-esc-w-simonk-autoshot-5v-1a-bec-2-4s.html) weighting 8g, with wires and bullet connectors, has been selected.
 
+#### Analysis
+
+Below is a base analysis of the Block-1A configuration. _**Note this does not include the weight and power consumpltion of the Flight Control and other necessary equipment which will be added in later sections**_
+
+[![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/eCalc-Propulsion.png)](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/eCalc-Propulsion.png)
+
+[![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/eCalc-Propulsion-Graph.png)](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/eCalc-Propulsion-Graph.png)
+
+[xCalc Model Setup](http://www.ecalc.ch/xcoptercalc.php?ecalc&lang=en&cooling=good&rotornumber=4&config=flat&frame=250&tiltlimit=90&weight=208&calc=sum&elevation=500&airtemp=25&qnh=1013&batteries=0&battcap=3500&battri=0.0052&battv=3.7&battccont=30&battcmax=60&battweight=70.25&chargestate=0&s=3&p=1&battdisc=0.85&esc=0&esccont=20&escmax=30&escri=0.01&escweight=8&motor=lumenier&type=101|rx1806-14**&gear=1&propeller=gws&diameter=5&pitch=3&blades=3&project=RD-B1A)
+
 ### Flight Control Subsystem
 
 ### Telemetry Subsystem
 
 ### Ground Station Subsystem
-
-### Analysis
-
-Below is a base analysis of the Block-1 configuration. _**Note this is incomplete at this point.**_
-
-[![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1-RX1806-14-2300-setup.png)](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1-RX1806-14-2300-setup.png)
-
-[![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1-RX1806-14-2300-graph.png)](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1-RX1806-14-2300-graph.png)
-
-[Parameterized eCalc setup](http://www.ecalc.ch/xcoptercalc.php?ecalc&lang=en&cooling=good&rotornumber=4&config=flat&frame=400&tiltlimit=90&weight=208&calc=sum&elevation=500&airtemp=25&qnh=1013&batteries=0&battcap=3500&battri=0.0033&battv=3.7&battccont=30&battcmax=90&battweight=70&chargestate=0&s=3&p=1&battdisc=0.85&esc=0&esccont=20&escmax=30&escri=0.01&escweight=8&motor=lumenier&type=101|rx1806-14**&gear=1&propeller=gemfan&diameter=5&pitch=3&blades=3&project=RD-B1)
