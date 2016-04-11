@@ -131,18 +131,19 @@ Scouring the Internet uncovered the following 3S1P batteries (ok, the some rando
 * [Zippy Compact 3700mAh 25C](http://www.hobbyking.com/hobbyking/store/__21355__ZIPPY_Compact_3700mAh_3S_25C_Lipo_Pack.html)
 * [Lectron Pro 3500mAh 30C/60C](https://www.commonsenserc.com/product_info.php?cPath=37_199&products_id=5888)
 
-Another possiblity is to build a custom battery pack from Lithium Ion Cylindrical Cell like [LG 18650 3000mAh 20C](http://www.batteryspace.com/lg-lithium-18650-rechargeable-cell-3-6v-3000mah-10-8wh-20a-rate---lg-18650hg2---iec-un38-3-passed.aspx). Assuming a 10%(by weight) per cell overhead for wiring/shrink tubing/connectors a 3S1P pack would weight 158 with assuming a de-rated discharge capacity 60A.
+Another possiblity is to build a [custom battery pack](Custom Battery Pack) from Lithium Ion Cylindrical Cell like [LG 18650 3000mAh 20C](http://www.batteryspace.com/lg-lithium-18650-rechargeable-cell-3-6v-3000mah-10-8wh-20a-rate---lg-18650hg2---iec-un38-3-passed.aspx). Assuming a 10%(by weight) per cell overhead for wiring/shrink tubing/connectors a 3S1P pack would weight 158 with assuming a de-rated discharge capacity 60A.
 
 ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/energy-density.png)
 
-| Brand   |  mAh | C Rating | Weight |  Energy Density  |
-| ------- | ----:| --------:| ------:|  ---------------:|
-|         |      |          |        |                  |
-| MaxAMPS | 3250 |      150 |    249 |            39.96 |
-| Turnigy | 3600 |       20 |    299 |            34.45 |
-| Zippy   | 3700 |       25 |    264 |            39.39 |
-| Lectron | 3500 |       30 |    210 |            48.57 |
-| LG Chem | 3000 |       60 |    158 |            60.76 |
+Results for [Battery Analysis Model Setup](Battery Model Setup) for Hover State:
+
+| Brand   |  mAh | C Rating | Weight |  Energy Density  | Hover Time(min) |
+| ------- | ----:| --------:| ------:|  ---------------:| ---------------:|
+| MaxAMPS | 3250 |      150 |    249 |            39.96 |                 |
+| Turnigy | 3600 |       20 |    299 |            34.45 |                 |
+| Zippy   | 3700 |       25 |    264 |            39.39 |                 |
+| Lectron | 3500 |       30 |    210 |            48.57 |                 |
+| LG Chem | 3000 |       60 |    158 |            60.76 |                 |
 
  
 
