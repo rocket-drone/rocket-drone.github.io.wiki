@@ -141,11 +141,13 @@ Results for [Battery Analysis Model Setup](Battery Model Setup) for Hover State:
 
 | Brand   | Cells |  mAh | C Rating | Weight |  Energy Density  | Hover Time(min) |
 | ------- | -----:| ----:| --------:| ------:|  ---------------:| ---------------:|
-| MaxAMPS |     3 | 3250 |      150 |    249 |            39.96 |                 |
-| Turnigy |     3 | 3600 |       20 |    299 |            34.45 |                 |
-| Zippy   |     3 | 3700 |       25 |    264 |            39.39 |                 |
-| Lectron |     3 | 3500 |       30 |    210 |            48.57 |                 |
-| LG Chem |     3 | 3000 |       60 |    158 |            60.76 |                 |
+| MaxAMPS |     3 | 3250 |      150 |    249 |            39.96 |            12.8 |
+| Turnigy |     3 | 3600 |       20 |    299 |            34.45 |            12.4 |
+| Zippy   |     3 | 3700 |       25 |    264 |            39.39 |            13.6 |
+| Lectron |     3 | 3500 |       30 |    210 |            48.57 |            15.2 |
+| LG Chem |     3 | 3000 |       60 |    158 |            60.76 |            14.5 |
+
+[Raw Results for xCalc Battery Analysis](https://docs.google.com/spreadsheets/d/1dLbEUzGq_k_5oIIluu0F5HrBVoGPw9U6fGSfU10N5J4/edit?usp=sharing)
 
 
 #### Electronic Speed Control (ESC)
