@@ -153,6 +153,25 @@ From an Energy Density perspective, The Lectron and the LG Chem batteries are su
 
 #### Electronic Speed Control (ESC)
 
+For commonly available ESC, the primary parameters (this is optimistic, but still looking for information) for the ESC are:
+
+1. Max continuous/burst current (A)
+2. Weight (g)
+3. Firmware (BLHeli, SimonK, KISS)
+
+From previous [Motor Analysis Model Setup](Motor Model Setup) on a per motor basis:
+
+| Motor/Battery Configuration |         3S1P* |        4S1P* |
+| --------------------------- | -------------:| ------------:|
+| RX1806-14                   |               |              |
+| - Hover                     |         2.94A |        2.62A |
+| - Max                       |         8.98A |        13.5A |
+| KDE1806XF-2350              |               |              |
+| - Hover                     |         2.50A |        2.43A |
+| - Max                       |        11.38A |       17.36A |
+
+Indicates a 20A ESC should accommodate both the Block-1A and Block-1B propulsion subsystem. The [Lumenier Mini 20A ESC w/ SimonK AutoShot, 5V/1A BEC (2-4s)](http://www.getfpv.com/electronics/electronic-speed-controllers-esc/lumenier-mini-20a-esc-w-simonk-autoshot-5v-1a-bec-2-4s.html) weighting 8g, with wires and bullet connectors, has been selected.
+
 ### Flight Control Subsystem
 
 ### Telemetry Subsystem
