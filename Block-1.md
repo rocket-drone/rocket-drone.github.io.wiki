@@ -126,17 +126,21 @@ From this, battery packs in the 30C/45C range for 3S1P configuration and 45C/80C
 
 Scouring the Internet uncovered the following 3S1P batteries (ok, the some random selection):
 
-http://www.maxamps.com/proddetail.php?prod=Lipo-3250-111-Pack
+* [MaxAMPS 3S 3250mAh 150C](http://www.maxamps.com/proddetail.php?prod=Lipo-3250-111-Pack)
+* [Turnigy 3S 3600mAh 20C](http://www.hobbyking.com/hobbyking/store/__9466__Turnigy_3600mAh_3S_20C_Lipo_Pack.html)
+* [Zippy Compact 3700mAh 25C](http://www.hobbyking.com/hobbyking/store/__21355__ZIPPY_Compact_3700mAh_3S_25C_Lipo_Pack.html)
+* [Lectron Pro 3500mAh 30C/60C](https://www.commonsenserc.com/product_info.php?cPath=37_199&products_id=5888)
 
-http://www.hobbyking.com/hobbyking/store/__9466__Turnigy_3600mAh_3S_20C_Lipo_Pack.html
+Another possiblity is to build a custom battery pack from Lithium Ion Cylindrical Cell like [LG 18650 3000mAh 20C](http://www.batteryspace.com/lg-lithium-18650-rechargeable-cell-3-6v-3000mah-10-8wh-20a-rate---lg-18650hg2---iec-un38-3-passed.aspx). Assuming a 5g per cell overhead for wiring/shrink tubing/connectors a 3S1P pack would weight 152g with assuming a de-rated discharge capacity 60A.
 
-http://www.hobbyking.com/hobbyking/store/__21355__ZIPPY_Compact_3700mAh_3S_25C_Lipo_Pack.html
+![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/energy-density.png)
 
-https://www.commonsenserc.com/product_info.php?cPath=37_199&products_id=5888
+| Brand   |  mAh | C Rating | Weight |  Energy Density  |
+| ------- | ----:| --------:| ------:|  ---------------:|
+|         |      |          |        |                  |
+| MaxAMPS | 3250 |      150 |    249 |  
+ 
 
-Lithium Ion
-
-http://www.batteryspace.com/lg-lithium-18650-rechargeable-cell-3-6v-3000mah-10-8wh-20a-rate---lg-18650hg2---iec-un38-3-passed.aspx
 
  
 
