@@ -6,6 +6,8 @@ The multi-rotor community has identified three mission profiles and built flight
 2. Sport/FPV ([Serious Pro](http://seriouslypro.com), [ImersionRC](http://www.immersionrc.com))
 3. Autonomous Operations ([PX4Hawk](https://pixhawk.org), [ArduPilot](http://ardupilot.org/copter/index.html))
 
+### Hardware
+
 As a research platform, the Rocket Drone project is [focused](https://github.com/rocket-drone/rocket-drone.github.io/wiki#design-goals) on the Autonomous Operations profile with a emphasis on the integration of emerging autonomous technologies. Both [PX4Hawk](https://pixhawk.org), [ArduPilot](http://ardupilot.org/copter/index.html) are primarily open source (and members of the [DroneCode](https://www.dronecode.org) project) flight control firmware stack running on a selection of hardware platforms.
 
 ArduPilot supports:
@@ -46,4 +48,5 @@ From the designer of the PixRacer:
 
 The PixRacer Open Source Hardware Design files are available on github [here](https://github.com/AUAV-OpenSource/FMUv4-PixRacer).
 
+### Firmware
 The select of PixRacer firmware will be deferred until the [Block-1 Testing](https://github.com/rocket-drone/rocket-drone.github.io/wiki/Block-1#block-1-test) phase.
