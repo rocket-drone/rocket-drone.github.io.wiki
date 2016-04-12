@@ -26,5 +26,24 @@ PixHawk supports:
 * [PixRacer](https://pixhawk.org/modules/pixracer)
 * [AeroCore v2](https://store.gumstix.com/expansion/overo-expansion/aerocore-2-for-overo.html)
 
+The Rocket Drone project and the RD-B1 platform will use the PixRacer V1 hardware in combination with recommended ACPS4 power distribution board. 
 
+[PixRacer Specifications](http://www.auav.co/product-p/xr-v1.htm):
+* Integrated Wifi telemetry and boot loading through ESP8266 (config and firmware)
+* Invensense ICM-20608 Accel / Gyro (4 KHz)
+* Invensense MPU9250 Accel / Gyro / Mag (4 KHz)
+* Honeywell HMC5983 magnetometer with temperature compensation
+* Measurement Specialties MS5611 barometer
+* JST GH connectors
+* microSD
+* Futaba S.BUS and S.BUS2 / Spektrum DSM2 and DSMX / Graupner SUMD / PPM input / Yuneec ST24
+* FrSky telemetry port
+* OneShot PWM out (configurable)
 
+From the designer of the PixRacer:
+
+> Some have asked if it was a mistake to name our board “PixRacer”, be assured this was a well thought out decision. DIY flight controller software development in and for the FPV / FPV Racing communities are pushing the limits, capabilities and ease of use. Like many other complimentary industries we will all benefit. Think about the technology that has filtered from car racing to the average consumer automobiles or the various space agency derived tech that we use each and every day.
+
+The PixRacer Open Source Hardware Design files are available on github [here](https://github.com/AUAV-OpenSource/FMUv4-PixRacer).
+
+The select of PixRacer firmware will be deferred until the [Block-1 Testing](https://github.com/rocket-drone/rocket-drone.github.io/wiki/Block-1#block-1-test) phase.
