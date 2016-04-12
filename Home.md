@@ -20,7 +20,7 @@ The Rocket Drone project aims to recreate some of the Aerial Robots experiments 
     - Laptop class ground station with real-time telemetry.
     - In-flight way-point identification.
 
-##### Design Plan
+##### Development Road Map
 
 * [[Block 1]] - Airframe, Propulsion, Flight Control and Telemetry Integration.
 * [[Block 2]] - Indoor/Outdoor Position and Velocity Sensor Support.
