@@ -29,7 +29,7 @@ RB-B1A testing will determine baseline:
 * [Airframe Subsystem](Block 1 Design Airframe)
 * [Propulsion Subsystem](Block 1 Design Propulsion)
 * [Flight Control Subsystem](Block 1 Design Flight Control)
-* [Telemetry Subsystem](Block 1 Design Telemetry)
+* [Air Ground Communications Subsystem](Block 1 Design Air Ground Communications)
 * [Ground Station Subsystem](Block 1 Design Ground Station)
 
 ## Block 1 Build
