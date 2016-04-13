@@ -9,7 +9,7 @@ The Block-1 Ground Station is responsible for:
 
 The Ground Station will consist of the following hardware:
 
- Apple Mac Air
+* Apple Mac Air
 * [HolyBro FPV Radio Telemetry Set](http://www.holybro.com/product/15)
 * USB Cables
 
