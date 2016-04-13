@@ -37,5 +37,47 @@ The 900MHZ band will be used for bi-directional telemetry and mission control.  
 
 #### 2.4GHZ Band
 
-The 2.4GHZ band will be used for manual flight operations and emergency fail-safe operations.
+The 2.4GHZ band will be used for manual flight operations (MFO) and emergency fail-safe operations (EFSO). Optionally bi-directional telemetry will be available in this band.
+
+##### Radio Control 
+
+The MFO subsystem is based on the [FrSky Taranis X9D Plus Transmitter](http://www.frsky-rc.com/product/pro.php?pro_id=137) transmitter and the [FrSky X4RSB 3/16ch Telemetry Receiver](http://www.frsky-rc.com/product/pro.php?pro_id=135).
+
+The specifications for the X4RSB are:
+
+|                         | Description                  |
+| ----------------------- | ---------------------------- |
+| Dimension               | 40x22.5x6mm (L x W x H)      |
+| Weight                  | 5.8g                         |
+| Operating Range         | full range (>1.5km)          |
+| Operating Voltage Range | 4.0~10V                      |
+| Operating Current       | 100mA@5V                     |
+| Number of Channels      | 16Ch                         |
+| Ports                   | SBUS, S.PORT, 3ch PPM, RSSI* |
+| Protocol                | ACCST                        |
+**Need hardware modification*
+
+##### Wifi Telemetry
+
+The [PixRacer V1](http://www.auav.co/product-p/xr-v1.htm) is shipped with a [ESP8266 ESP-01 Wifi Module](https://pixhawk.org/peripherals/8266) loaded with custom open source [MavLink ESP8266 Firmware](https://github.com/dogmaphobic/mavesp8266).
+
+* 802.11 b/g/n
+* Wi-Fi Direct (P2P), soft-AP
+* Integrated TCP/IP protocol stack
+* Integrated TR switch, balun, LNA, power amplifier and matching network
+* Integrated PLLs, regulators, DCXO and power management units
+* +19.5dBm output power in 802.11b mode
+* Power down leakage current of <10uA
+* Integrated low power 32-bit CPU could be used as application processor
+* SDIO 1.1 / 2.0, SPI, UART
+* STBC, 1×1 MIMO, 2×1 MIMO
+* A-MPDU & A-MSDU aggregation & 0.4ms guard interval
+* Wake up and transmit packets in < 2ms
+* Standby power consumption of < 1.0mW (DTIM3)
+
+Wifi Telemetry performance will be evaluated during the [Block-1 Testing](https://github.com/rocket-drone/rocket-drone.github.io/wiki/Block-1#block-1-test) phase.
+
+#### 5.8GHZ Band
+
+Is reserved in [Block-1](Block 1), in [Block-2](Block 2) the the 5.8GHZ band will be use for Video transmission.
 
