@@ -1,1 +1,23 @@
-TODO
+The Block-1 Ground Station is responsible for:
+
+* Aircraft Configuration
+* Flight Telemetry Recording
+* Mission Planning
+* Mission Analysis
+
+### Hardware
+
+The Ground Station will consist of the following hardware:
+
+ Apple Mac Air
+* [HolyBro FPV Radio Telemetry Set](http://www.holybro.com/product/15)
+* USB Cables
+
+### Software
+
+* [VMWare Fusion V8](https://www.vmware.com/products/fusion)
+* [Ubuntu 14.04 TLS](http://releases.ubuntu.com/14.04)
+* [ROS Jade Turtle](http://wiki.ros.org/ROS/Installation)
+* [QGroundControl](http://qgroundcontrol.org)*
+* [APM Planner 2](http://ardupilot.org/planner2/index.html)
+
