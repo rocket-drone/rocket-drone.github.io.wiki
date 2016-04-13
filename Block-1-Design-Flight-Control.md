@@ -55,4 +55,4 @@ The PixRacer is supported by two related open source Flight Control Stacks:
 1. ArduPilot: https://github.com/ArduPilot/ardupilot
 2. PixHawk: https://github.com/PX4/Firmware
 
-The select of PixRacer firmware will be deferred until the [Block-1 Testing](https://github.com/rocket-drone/rocket-drone.github.io/wiki/Block-1#block-1-test) phase.
+The selection of PixRacer firmware will be deferred until the [Block-1 Testing](https://github.com/rocket-drone/rocket-drone.github.io/wiki/Block-1#block-1-test) phase.
