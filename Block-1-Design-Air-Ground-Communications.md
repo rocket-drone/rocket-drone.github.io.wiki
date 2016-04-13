@@ -13,7 +13,7 @@ There are 3 commonly used [ISM](https://en.wikipedia.org/wiki/ISM_band) RF bands
 
 #### 900MHZ
 
-The 900MHZ band will be used for bi-direction telemetry and mission control.  The 3DR Telemetry Radio base with [Sik](https://github.com/Dronecode/SiK) firmware will be used.  The [HolyBro FPV Radio Telemetry Set](http://www.holybro.com/product/15) based [HopeRF HM-TRP](http://www.hoperf.com/data_link/HM-TRP.html) has the following features:
+The 900MHZ band will be used for bi-direction telemetry and mission control.  The 3DR Telemetry Radio base with [SiK](https://github.com/Dronecode/SiK) firmware will be used.  The [HolyBro FPV Radio Telemetry Set](http://www.holybro.com/product/15) based [HopeRF HM-TRP](http://www.hoperf.com/data_link/HM-TRP.html) has the following features:
 
 * Interchangeable air and ground modules
 * Micro-USB port
