@@ -53,7 +53,7 @@ The specifications for the X4RSB are:
 | Operating Voltage Range | 4.0~10V                      |
 | Operating Current       | 100mA@5V                     |
 | Number of Channels      | 16Ch                         |
-| Ports                   | SBUS, S.PORT, 3ch PPM, RSSI* |
+| Ports                   | SBUS, S.PORT, 3ch PWM, RSSI* |
 | Protocol                | ACCST                        |
 **Need hardware modification*
 
