@@ -26,11 +26,26 @@ RB-B1A testing will determine baseline:
 * Max Vertical Climb Rate: Accuracy limited by manual flight control.
 
 ## Block 1 Design
+
+Subsystem Design:
+
 * [Airframe Subsystem](Block 1 Design Airframe)
 * [Propulsion Subsystem](Block 1 Design Propulsion)
 * [Flight Control Subsystem](Block 1 Design Flight Control)
 * [Air Ground Communications Subsystem](Block 1 Design Air Ground Communications)
 * [Ground Station Subsystem](Block 1 Design Ground Station)
+
+RD-B1A Specification:
+
+| Parameter        |         Value |
+| ---------------- | -------------:|
+| AUW (g)          |           597 |
+| Hover Time (min) |          17.2 |
+| Max Speed (km/h) |            57 |
+| Climb Rate (m/s) |           9.8 |
+| Thrust-Weight    |	     2.2:1 |
+| Cost             |       $887.89 |
+
 
 ## Block 1 Build
 
