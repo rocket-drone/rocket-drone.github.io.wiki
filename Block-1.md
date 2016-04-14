@@ -25,6 +25,10 @@ RB-B1A testing will determine baseline:
 * Max Hover Time: Accuracy limited by manual flight control.
 * Max Vertical Climb Rate: Accuracy limited by manual flight control.
 
+[RD-B1A Bill of Materials](https://docs.google.com/spreadsheets/d/1FR3SSG-H6-r_aoeqVhEwChRpdyFCJUtW9kOQEn3YhDU/edit?usp=sharing)
+
+[xCalc Model Setup](http://www.ecalc.ch/xcoptercalc.php?ecalc&lang=en&cooling=good&rotornumber=4&config=flat&frame=250&tiltlimit=90&weight=208&calc=sum&elevation=500&airtemp=25&qnh=1013&batteries=0&battcap=3500&battri=0.0052&battv=3.7&battccont=30&battcmax=60&battweight=70.25&chargestate=0&s=3&p=1&battdisc=0.85&esc=0&esccont=20&escmax=30&escri=0.01&escweight=8&motor=lumenier&accweight=25&type=101|rx1806-14**&gear=1&propeller=gws&diameter=5&pitch=3&blades=3&project=RD-B1A)
+
 ## Block 1 Design
 
 Subsystem Design:
@@ -46,6 +50,7 @@ RD-B1A Specification:
 | Thrust-Weight    |	     2.2:1 |
 | Cost             |       $887.89 |
 
+[xCalc Model Setup](http://www.ecalc.ch/xcoptercalc.php?ecalc&lang=en&cooling=good&rotornumber=4&config=flat&frame=250&tiltlimit=90&weight=208&calc=sum&elevation=500&airtemp=25&qnh=1013&batteries=0&battcap=3500&battri=0.0052&battv=3.7&battccont=30&battcmax=60&battweight=70.25&chargestate=0&s=3&p=1&battdisc=0.85&esc=0&esccont=20&escmax=30&escri=0.01&escweight=8&motor=lumenier&accweight=25&type=101|rx1806-14**&gear=1&propeller=gws&diameter=5&pitch=3&blades=3&project=RD-B1A)
 
 ## Block 1 Build
 
