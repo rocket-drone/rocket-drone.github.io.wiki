@@ -106,6 +106,7 @@ Results for [Battery Analysis Model Setup](Battery Model Setup) for Hover State:
 
 [Raw Results for xCalc Battery Analysis](https://docs.google.com/spreadsheets/d/1dLbEUzGq_k_5oIIluu0F5HrBVoGPw9U6fGSfU10N5J4/edit?usp=sharing)
 
+**NOTE: LG Chem C Rating is really 6.6667 C. Need to correct analysis.**
 From an Energy Density perspective, The Lectron and the LG Chem batteries are substantially better than the other three.  From a Hover Time perspective the Lectron is better due to the increased capacity, but this advantage would disappear as the parallel cells increases.  Due to the addional equipment needed to build a custom battery pack, an LG Chem 18650 battery pack will be deferred until Block-1C.
 
 #### Electronic Speed Control (ESC)
