@@ -1,4 +1,4 @@
-![](https://github.com/rocket-drone/rocket-drone.github.io/blob/master/images/rd-b1a-build/rd-b1a-1.jpg)
+![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-1.jpg)
 
 ![](https://github.com/rocket-drone/rocket-drone.github.io/blob/master/images/rd-b1a-build/rd-b1a-2.jpg)
 
