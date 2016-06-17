@@ -22,4 +22,3 @@
 
 ![](https://github.com/rocket-drone/rocket-drone.github.io/blob/master/images/rd-b1a-build/rd-b1a-14.jpg)
 
-![](https://github.com/rocket-drone/rocket-drone.github.io/blob/master/images/rd-b1a-build/rd-b1a-15.jpg)
