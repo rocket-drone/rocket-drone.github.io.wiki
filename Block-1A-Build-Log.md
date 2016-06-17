@@ -2,8 +2,6 @@
 
 ![](https://github.com/rocket-drone/rocket-drone.github.io/blob/master/images/rd-b1a-build/rd-b1a-2.jpg)
 
-![](https://github.com/rocket-drone/rocket-drone.github.io/blob/master/images/rd-b1a-build/rd-b1a-3.jpg)
-
 ![](https://github.com/rocket-drone/rocket-drone.github.io/blob/master/images/rd-b1a-build/rd-b1a-4.jpg)
 
 ![](https://github.com/rocket-drone/rocket-drone.github.io/blob/master/images/rd-b1a-build/rd-b1a-5.jpg)
