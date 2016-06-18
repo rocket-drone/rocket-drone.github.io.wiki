@@ -1,11 +1,19 @@
-Here we go, my first build log. Please excuse the missing information and pictures.  
+Here we go, my first build log (Please excuse the missing information and pictures)...
+
+<a href="https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/lumenier-danaus-front.jpg"><img src ="https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/lumenier-danaus-front.jpg" height="200" width="200" /></a>
+
+The available internal height of the [Danaus Airframe](http://goo.gl/k1WsEN) is 35mm, too tight for mounting the [PixRacer Flight Controller](https://goo.gl/m4S5s4) and the [APC4 Power Distribution Board ](http://goo.gl/4T0shr) stacked in the center of the frame with good RF noise and vibration isolation.  After much navel contemplation, the PixRacer will be mounted inside center and the APC4 will be mounted inside back third of the airframe.  This will allow the [[Block-4]] Companion Computer to be mount on the top.
+
+Given the internal mounting of the flight control and power distribution boards and size of the [Lectron Pro 3500mAh Battery](https://goo.gl/rn8Ira).  The [Lumenier Mini 20A ESCs](http://goo.gl/JmXfF6) will be mount on bottom side of the motor arms, while the battery will be strapped to the center bottom of the airframe. The 28mm height of the Lectron Pro 3500mAh Battery will require replacement of the the stock Danaus landing pegs with 50mm standoffs.
+
+First up is the Power Subsystem...
 
 ### Wiring up the Power Subsystem 
 
 
 Parts and Supplies:
 
-* 1 x [APC5 Power Distribution Board (PDB)](http://goo.gl/4T0shr)
+* 1 x [APC4 Power Distribution Board (PDB)](http://goo.gl/4T0shr)
 * 4 x [20A ESC](http://goo.gl/JmXfF6)
 * 4 x [3.5mm Female Bullet](http://goo.gl/Zl1Vsa)
 * 4 x [3.5mm Male Bullet](http://goo.gl/Zl1Vsa)
