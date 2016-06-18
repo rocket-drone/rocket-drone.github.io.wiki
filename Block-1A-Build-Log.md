@@ -10,8 +10,11 @@ First up is the Power Subsystem...
 
 ### Wiring up the Power Subsystem 
 
+Since this is first of at least 5 builds of the [Rocket Drone Project](https://github.com/rocket-drone/rocket-drone.github.io/wiki], the power subsystem will be built using bullet connectors for power distribution, this will allow easy replacement various components.  Due to conductivity for the carbon fiber airframe and a mismatch between the standardized 36x36mm electronics boards, plastic gift cards will be used for various custom mounting solutions. 
 
-Parts and Supplies:
+> A special shout-out to Ed of [Experimental Airline](https://goo.gl/3ZPcft) for demonstrating the incredible usefulness of the ubiquitous gift card. Ed has made scratch building both accessible and the art of the doable.
+
+#### Parts and Supplies:
 
 * 1 x [APC4 Power Distribution Board (PDB)](http://goo.gl/4T0shr)
 * 4 x [20A ESC](http://goo.gl/JmXfF6)
@@ -31,7 +34,7 @@ Parts and Supplies:
 
 #### Steps
 
-1. Cut and drill custom mounting plates from plastic ID card. Card break cleanly using a straight edge and box knife to score the card.
+1. Cut and drill custom mounting plates from plastic ID card. Cards break cleanly using a straight edge and box knife to score the card.
 2. Laminate aluminum foil and mounting plates using [3M Super77](https://goo.gl/RWsA6N).
 3. Remove ESC Power leads as they is not required.
 4. Cut, strip and tin red and black 12 gauge battery wires.
@@ -42,6 +45,21 @@ Parts and Supplies:
 9. Solder male XT60 to 12 gauge battery wire, heat shrink tubing to XT60 terminals
 10. Solder 14 gauge PDB-ESC wires and 12 gauge battery wires to PDB.
 11. Mount PDB to laminated mounting plates using nylon standoffs.
+
+### Mount Power and Propulsion Subsystems
+
+As discussed previously, the APC4 Power Distribution Board will be mounted on the bottom, inside back third of the airframe while the ESCs will be mount bottom of the motor arms.
+
+Parts and Supplies:
+
+*  1 x [Danaus Bottom Plate](http://goo.gl/GOGAQL)
+* 20 x [M3 35mm Aluminum Spacers](http://goo.gl/Xur0HR)
+* 24 x [M3 5mm Button Head Steel Screw](http://goo.gl/88d4Yl)
+*  4 x [M3 50mm Black Hex Standoffs](http://goo.gl/BfGjkA) 
+*  6 x [4" Plastic Cable Zip Tie](https://goo.gl/Od7vtP)
+
+https://goo.gl/HI9WVG
+
 
 ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-2.jpg)
 
