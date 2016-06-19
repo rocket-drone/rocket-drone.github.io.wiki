@@ -35,15 +35,25 @@ Since this is first of at least 5 builds of the [Rocket Drone Project](https://g
 #### Steps
 
 1. Cut and drill custom mounting plates from plastic ID card. Cards break cleanly using a straight edge and box knife to score the card.
+
 2. Laminate aluminum foil and mounting plates using [3M Super77](https://goo.gl/RWsA6N).
+
 3. Remove ESC Power leads as they is not required.
+
 4. Cut, strip and tin red and black 12 gauge battery wires.
+
 5. Cut, strip and tin 2 pair red and black 14 gauge PDB to ESC wires.
+
 6. Strip and tin ESC power wires.
+
 7. Solder 3.5mm Male Bullet and the red leads of two ESC. Repeat for the black leads. Repeat for the other pair of ESCs.
+
 8. Solder 3.5mm Female Bullets to to 14 gauge PDB-ESC wires.
-9. Solder male XT60 to 12 gauge battery wire, heat shrink tubing to XT60 terminals
+
+9. Solder male XT60 to 12 gauge battery wire, heat shrink tubing to XT60 terminals.
+
 10. Solder 14 gauge PDB-ESC wires and 12 gauge battery wires to PDB.
+
 11. Mount PDB to laminated mounting plates using nylon standoffs.
 
 ### Mount Power and Propulsion Subsystems
@@ -76,8 +86,10 @@ Parts and Supplies:
 
    ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-5.jpg)
 
-5. Mount motors to arm with M2 screws (Optionally use Loctite)
+5. Mount motors to arm with M2 screws (Optionally use Loctite).
+
 6. Test motor spin direction. Left front and right rear turn clockwise while right front and left rear turn counter-clockwise.
+
 7. Collect ESC wires and zip tie to motor arm.
 
 ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-6.jpg)
