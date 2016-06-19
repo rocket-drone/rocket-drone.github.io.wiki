@@ -51,8 +51,9 @@ Since this is first of at least 5 builds of the [Rocket Drone Project](https://g
 As discussed previously, the APC4 Power Distribution Board will be mounted on the bottom, inside back third of the airframe while the ESCs will be mount bottom of the motor arms.
 
 Parts and Supplies:
-
+*  4 x [Lumenier RX1806-14 2300Kv Motor](http://goo.gl/aWV0FK)
 *  1 x [Danaus Bottom Plate](http://goo.gl/GOGAQL)
+* 16 x [M2 5mm Button Head Screws](http://goo.gl/S2Cwfr)
 * 20 x [M3 35mm Aluminum Spacers](http://goo.gl/Xur0HR)
 * 24 x [M3 5mm Button Head Steel Screw](http://goo.gl/88d4Yl)
 *  4 x [M3 50mm Black Hex Standoffs](http://goo.gl/BfGjkA) 
