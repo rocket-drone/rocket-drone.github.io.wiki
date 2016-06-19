@@ -66,13 +66,17 @@ Parts and Supplies:
 
 1. Mount 35mm aluminum frame spacers on air side of the bottom (Optionally use Loctite).
 2. Mount 50mm landing standoffs on ground side of the bottom plate (Optionally use Loctite).
-3. 
-
-![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-2.jpg)
+3. Mount APC4 to bottom plate using double sided foam tape and 2 zip ties.
 
 ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-4.jpg)
 
+4. Thread ESCs to underside of bottom plate, mount with double side foam tape.
+
 ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-5.jpg)
+
+5. Mount motors to arm with M2 screws (Optionally use Loctite)
+6. Test motor spin direction. Left front and right rear turn clockwise while right front and left rear turn counter-clockwise.
+7. Collect ESC wires and zip tie to motor arm.
 
 ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-6.jpg)
 
