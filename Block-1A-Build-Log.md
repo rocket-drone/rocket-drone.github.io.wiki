@@ -1,6 +1,6 @@
-Here we go, my first build log (Please excuse the missing information and pictures)...
+<a href="https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/lumenier-danaus-front.jpg"><img src ="https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/lumenier-danaus-front.jpg" height="400" width="400" /></a>
 
-<a href="https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/lumenier-danaus-front.jpg"><img src ="https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/lumenier-danaus-front.jpg" height="200" width="200" /></a>
+Here we go, my first build log (Please excuse the missing information and pictures)...
 
 The available internal height of the [Danaus Airframe](http://goo.gl/k1WsEN) is 35mm, too tight for mounting the [PixRacer Flight Controller](https://goo.gl/m4S5s4) and the [APC4 Power Distribution Board ](http://goo.gl/4T0shr) stacked in the center of the frame with good RF noise and vibration isolation.  After much navel contemplation, the PixRacer will be mounted inside center and the APC4 will be mounted inside back third of the airframe.  This will allow the [[Block-4]] Companion Computer to be mount on the top.
 
@@ -30,9 +30,9 @@ Since this is first of at least 5 builds of the [Rocket Drone Project](https://g
 * [Heat Shrink Tubing](https://goo.gl/HI2JzF)
 * [Reynolds Wrap Heavy Duty Aluminum Foil](https://goo.gl/5ethjK)
  
-   ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-1.jpg)
-
 #### Steps
+
+   ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-1.jpg)
 
 1. Cut and drill custom mounting plates from plastic ID card. Cards break cleanly using a straight edge and box knife to score the card.
 
@@ -60,7 +60,8 @@ Since this is first of at least 5 builds of the [Rocket Drone Project](https://g
 
 As discussed previously, the APC4 Power Distribution Board will be mounted on the bottom, inside back third of the airframe while the ESCs will be mount bottom of the motor arms.
 
-Parts and Supplies:
+#### Parts and Supplies
+
 *  1 x Power Subsystem
 *  4 x [Lumenier RX1806-14 2300Kv Motor](http://goo.gl/aWV0FK)
 *  1 x [Danaus Bottom Plate](http://goo.gl/GOGAQL)
