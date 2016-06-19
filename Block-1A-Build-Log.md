@@ -14,7 +14,7 @@ First up is the Power Subsystem...
 
 Since this is first of at least 5 builds of the [Rocket Drone Project](https://github.com/rocket-drone/rocket-drone.github.io/wiki], the power subsystem will be built using bullet connectors for power distribution, this will allow easy replacement various components.  Due to conductivity for the carbon fiber airframe and a mismatch between the standardized 36x36mm electronics boards, plastic gift cards will be used for various custom mounting solutions. 
 
-> A special shout-out to Ed of [Experimental Airline](https://goo.gl/3ZPcft) for demonstrating the incredible usefulness of the ubiquitous gift card. Ed has made scratch building both accessible and the art of the doable.
+> A special shout-out to Ed of [Experimental Airlines](https://goo.gl/3ZPcft) for demonstrating the incredible usefulness of the ubiquitous gift card. Ed has made scratch building both accessible and the art of the doable.
 
 #### Parts and Supplies:
 
