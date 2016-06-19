@@ -65,7 +65,9 @@ Parts and Supplies:
 #### Steps
 
 1. Mount 35mm aluminum frame spacers on air side of the bottom (Optionally use Loctite).
+
 2. Mount 50mm landing standoffs on ground side of the bottom plate (Optionally use Loctite).
+
 3. Mount APC4 to bottom plate using double sided foam tape and 2 zip ties.
 
    ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-4.jpg)
