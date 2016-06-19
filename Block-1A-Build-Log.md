@@ -30,7 +30,7 @@ Since this is first of at least 5 builds of the [Rocket Drone Project](https://g
 * [Heat Shrink Tubing](https://goo.gl/HI2JzF)
 * [Reynolds Wrap Heavy Duty Aluminum Foil](https://goo.gl/5ethjK)
  
-![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-1.jpg)
+   ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-1.jpg)
 
 #### Steps
 
@@ -92,7 +92,7 @@ Parts and Supplies:
 
 7. Collect ESC wires and zip tie to motor arm.
 
-![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-6.jpg)
+   ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-6.jpg)
 
 ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-7.jpg)
 
