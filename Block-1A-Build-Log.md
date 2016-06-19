@@ -4,7 +4,7 @@
 
 Here we go, my first build log (Please excuse the missing information and pictures)...
 
-The available internal height of the [Danaus Airframe](http://goo.gl/k1WsEN) is 35mm, too tight for mounting the [PixRacer Flight Controller](https://goo.gl/m4S5s4) and the [APC4 Power Distribution Board ](http://goo.gl/4T0shr) stacked in the center of the frame with good RF noise and vibration isolation.  After much navel contemplation, the PixRacer will be mounted inside center and the APC4 will be mounted inside back third of the airframe.  This will allow the [[Block-4]] Companion Computer to be mount on the top.
+The available internal height of the airframe is 35mm, too tight for mounting the [PixRacer Flight Controller](https://goo.gl/m4S5s4) and the [APC4 Power Distribution Board ](http://goo.gl/4T0shr) stacked in the center of the frame with good RF noise and vibration isolation.  After much navel contemplation, the PixRacer will be mounted inside center and the APC4 will be mounted inside back third of the airframe.  This will allow the [[Block-4]] Companion Computer to be mount on the top.
 
 Given the internal mounting of the flight control and power distribution boards and size of the [Lectron Pro 3500mAh Battery](https://goo.gl/rn8Ira).  The [Lumenier Mini 20A ESCs](http://goo.gl/JmXfF6) will be mount on bottom side of the motor arms, while the battery will be strapped to the center bottom of the airframe. The 28mm height of the Lectron Pro 3500mAh Battery will require replacement of the the stock Danaus landing pegs with 50mm standoffs.
 
