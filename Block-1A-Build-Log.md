@@ -95,9 +95,22 @@ As discussed previously, the APC4 Power Distribution Board will be mounted on th
 
 7. Collect ESC wires and zip tie to motor arm.
 
+### Flight Controller Stack
+
+
+#### Parts and Supplies
+
    ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-6.jpg)
 
-![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-7.jpg)
+#### Steps
+
+### RC Receiver
+
+#### Parts and Supplies
+
+  ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-7.jpg)
+
+#### Steps
 
 ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-8.jpg)
 
