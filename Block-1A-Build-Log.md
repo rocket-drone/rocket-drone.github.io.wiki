@@ -154,7 +154,8 @@ The [Telemetry Transceiver](http://goo.gl/T29Mhe) will be mounted on the top-sid
 
 6. Cut out custom mount plate for the X4B-SR. Zip tie receiver to the plate.
 
-7. 
+7. Strip and tin PixRacer 150mm OSD Cable, remove AIN and + pin from the FrSky S.Port Cable. Solder cable wires per table above.  Cover with heat shrink tubing. Sorry no pictures.
+
    ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-7.jpg)
 
    ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-8.jpg)
