@@ -101,11 +101,21 @@ As discussed previously, the APC4 Power Distribution Board will be mounted on th
 
 Next up is the Flight Control and Telemetry subsystems. The [PixRacer Flight Controller](https://goo.gl/huHTjC) requires vibration isolation for good performance of the on-board accelerometer and damping the for barometer.  [Kyosho Z8006 Zeal Vibration Absorption Sheet](https://goo.gl/FzY6tg) in conjunction with a [custom mounting plate](https://raw.githubusercontent.com/rocket-drone/rocket-drone.github.io/master/docs/36x36-board.dxf) will be used isolate the PixRacer from the airframe.  A small piece of open cell weather stripping will be used to dampen the barometer.
 
-The [FrSky X4R-SB Radio Receiver](http://goo.gl/3LJIN5) can provide RX RSSI measurements 100mil jumper wire soldered to a pad on the X4R-SB. See this [pdf](https://github.com/rocket-drone/rocket-drone.github.io/blob/master/docs/X4R-X4RSB.pdf) for more information. A custom mounting plate will be used interface between the airframe and the receiver via double sided foam tape.
+The [FrSky X4R-SB Radio Receiver](http://goo.gl/3LJIN5) can provide RX RSSI measurements 100mil jumper wire soldered to a pad on the X4R-SB. See this [pdf](https://github.com/rocket-drone/rocket-drone.github.io/blob/master/docs/X4R-X4RSB.pdf) for more information. A custom mounting plate will be used interface between the airframe and the receiver via double sided foam tape.  
+
+A custom cable S.Port cable must be assembled with the following pinout:
+
+| PixRacer FrSky Port | X4R-SB S.PORT | Comments   |
+| =================== | ============= | =========  |
+|                 VCC | +             | No Connect |
+|                 GND | -             | Connect    |
+|                 TX  | S.Port        | Connect    |
+|                 RX  | S.Port        | Connect    |
+|                     | AIN           | No Connect |
 
 The PixRacer switch and buzz will mounted to the rear of airframe using a custom plate and zip ties.
 
-The [Telemetry Transceiver](http://goo.gl/T29Mhe) will be mounted on the top-side of the airframe using double side foam tape.
+The [Telemetry Transceiver](http://goo.gl/T29Mhe) will be mounted on the top-side of the airframe using double mounting tape.
 
 #### Parts and Supplies
 
@@ -114,20 +124,35 @@ The [Telemetry Transceiver](http://goo.gl/T29Mhe) will be mounted on the top-sid
 * 1 x [MAVESP8266 WIFI ADAPTOR](http://goo.gl/jBwDSS)
 * 1 x [FrSky X4R-SB](http://goo.gl/a5qUt6)
 * 1 x [HolyBro Telemetry Transceiver 500mW 913MHZ](http://goo.gl/3LJIN5)
+* 1 x [PixRacer 150mm OSD Cable GH(4) TO (SEPARATE 2.54MM FEMALES)](http://goo.gl/Hv4nK1)
+* 1 x [FrSky S.Port Cable](http://goo.gl/a5qUt6)
 * 1 x [PixRacer Buzzer/Switch Cable](http://goo.gl/Iz7MNA)
 * 4 x [6MM Male/Female Nylon Space M3](https://goo.gl/jolzuT)
 * 4 x [M3 Nylon Nuts](https://goo.gl/jolzuT)
 * 4 x [M3 Nylon Screws](https://goo.gl/jolzuT)
 * 1 x [1x1" Open Cell Weather Stripping](https://goo.gl/aXFwDQ)
+* 2 x [36x5mm Kyosho Zeal Strips](https://goo.gl/FzY6tg)
 * 1 x [Breadboard Jumper Wire Male/Male](https://goo.gl/3YtNlS)
 * 2 x [4" Plastic Cable Zip Tie](https://goo.gl/Od7vtP)
+* [Scotch Extreme Mounting Tape](https://goo.gl/HI9WVG)
 
 #### Steps
 
 1. Cut and drill custom mounting plates from plastic ID card. Cards break cleanly using a straight edge and box knife to score the card. A [36x36mm template](https://raw.githubusercontent.com/rocket-drone/rocket-drone.github.io/master/docs/36x36-board.dxf) can be found here.
 
+2. Attach PixRacer to custom mounting plate use M3 nylon standoffs, screws and nuts.
+
+3. Cut 2 36x5mm Zeal anti-vibration strips and attach to custom mounting plate with PixRacer (sorry no photos).
+
    ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-6.jpg)
 
+4. Carefully remove paper from X4B-SR receiver.  Cut jumper wire to wrap down the long side to the receiver.
+
+5. Strip and tin the cut end of the jumper wire. Solder to the RSSI pad of the X4R-SB. Replace receiver paper wrapper.
+
+6. Cut out custom mount plate for the X4B-SR. Zip tie receiver to the plate.
+
+7. 
    ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-7.jpg)
 
    ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-8.jpg)
