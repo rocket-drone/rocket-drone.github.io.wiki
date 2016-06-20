@@ -36,7 +36,7 @@ Since this is first of at least 5 builds of the [Rocket Drone Project](https://g
 
    ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-1.jpg)
 
-1. Cut and drill custom mounting plates from plastic ID card. Cards break cleanly using a straight edge and box knife to score the card.
+1. Cut and drill custom mounting plates from plastic ID card. Cards break cleanly using a straight edge and box knife to score the card. A [36x36mm template](https://raw.githubusercontent.com/rocket-drone/rocket-drone.github.io/master/docs/36x36-board.dxf) can be found here.
 
 2. Laminate aluminum foil and mounting plates using [3M Super77](https://goo.gl/RWsA6N).
 
@@ -95,8 +95,15 @@ As discussed previously, the APC4 Power Distribution Board will be mounted on th
 
 7. Collect ESC wires and zip tie to motor arm.
 
-### Flight Controller Stack
+### Assemble Flight Control Electronics and Telemetry
 
+Next up is the Flight Control and Telemetry subsystems. The [PixRacer Flight Controller](https://goo.gl/huHTjC) requires vibration isolation for good performance of the on-board accelerometer and damping the for barometer.  [Kyosho Z8006 Zeal Vibration Absorption Sheet](https://goo.gl/FzY6tg) in conjunction with a [custom mounting plate](https://raw.githubusercontent.com/rocket-drone/rocket-drone.github.io/master/docs/36x36-board.dxf) will be used isolate the PixRacer from the airframe.  A small piece of open cell weather stripping will be used to dampen the barometer.
+
+The [FrSky X4R-SB Radio Receiver](http://goo.gl/3LJIN5) can provide RX RSSI measurements 100mil jumper wire soldered to a pad on the X4R-SB. See this [pdf](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/docs/X4R-X4RSB.pdf) for more information. A custom mounting plate will be used interface between the airframe and the receiver via double sided foam tape.
+
+
+
+https://goo.gl/aXFwDQ  
 
 #### Parts and Supplies
 
@@ -104,17 +111,12 @@ As discussed previously, the APC4 Power Distribution Board will be mounted on th
 
 #### Steps
 
-### RC Receiver
+   ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-7.jpg)
 
-#### Parts and Supplies
+   ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-8.jpg)
 
-  ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-7.jpg)
+   ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-9.jpg)
 
-#### Steps
-
-![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-8.jpg)
-
-![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-9.jpg)
 
 ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-10.jpg)
 
