@@ -95,6 +95,8 @@ As discussed previously, the APC4 Power Distribution Board will be mounted on th
 
 7. Collect ESC wires and zip tie to motor arm.
 
+   ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-6.jpg)
+
 ### Assemble Flight Control Electronics and Telemetry
 
 Next up is the Flight Control and Telemetry subsystems. The [PixRacer Flight Controller](https://goo.gl/huHTjC) requires vibration isolation for good performance of the on-board accelerometer and damping the for barometer.  [Kyosho Z8006 Zeal Vibration Absorption Sheet](https://goo.gl/FzY6tg) in conjunction with a [custom mounting plate](https://raw.githubusercontent.com/rocket-drone/rocket-drone.github.io/master/docs/36x36-board.dxf) will be used isolate the PixRacer from the airframe.  A small piece of open cell weather stripping will be used to dampen the barometer.
@@ -104,8 +106,6 @@ The [FrSky X4R-SB Radio Receiver](http://goo.gl/3LJIN5) can provide RX RSSI meas
 The PixRacer switch and buzz will mounted to the rear of airframe using a custom plate and zip ties.
 
 The [Telemetry Transceiver](http://goo.gl/T29Mhe) will be mounted on the top-side of the airframe using double side foam tape.
-
-https://goo.gl/aXFwDQ  
 
 #### Parts and Supplies
 
@@ -120,10 +120,13 @@ https://goo.gl/aXFwDQ
 * 4 x [M3 Nylon Screws](https://goo.gl/jolzuT)
 * 1 x [1x1" Open Cell Weather Stripping](https://goo.gl/aXFwDQ)
 * 1 x [Breadboard Jumper Wire Male/Male](https://goo.gl/3YtNlS)
-
-   ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-6.jpg)
+* 2 x [4" Plastic Cable Zip Tie](https://goo.gl/Od7vtP)
 
 #### Steps
+
+1. Cut and drill custom mounting plates from plastic ID card. Cards break cleanly using a straight edge and box knife to score the card. A [36x36mm template](https://raw.githubusercontent.com/rocket-drone/rocket-drone.github.io/master/docs/36x36-board.dxf) can be found here.
+
+   ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-6.jpg)
 
    ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-7.jpg)
 
