@@ -113,6 +113,7 @@ A custom cable S.Port cable must be assembled with the following pinout:
 |                 RX  | S.Port        | Connect    |
 |                     | AIN           | No Connect |
 
+See [PX4 H/W Wiring](http://px4.io/docs/hw-wiring-diagrams) and this [thread](http://diydrones.com/profiles/blog/show?id=705844%3ABlogPost%3A2170634&commentId=705844%3AComment%3A2187663&xg_source=activity) for more information.
 
 The PixRacer switch and buzz will mounted to the rear of airframe using a custom plate and zip ties.
 
