@@ -99,7 +99,7 @@ As discussed previously, the APC4 Power Distribution Board will be mounted on th
 
 Next up is the Flight Control and Telemetry subsystems. The [PixRacer Flight Controller](https://goo.gl/huHTjC) requires vibration isolation for good performance of the on-board accelerometer and damping the for barometer.  [Kyosho Z8006 Zeal Vibration Absorption Sheet](https://goo.gl/FzY6tg) in conjunction with a [custom mounting plate](https://raw.githubusercontent.com/rocket-drone/rocket-drone.github.io/master/docs/36x36-board.dxf) will be used isolate the PixRacer from the airframe.  A small piece of open cell weather stripping will be used to dampen the barometer.
 
-The [FrSky X4R-SB Radio Receiver](http://goo.gl/3LJIN5) can provide RX RSSI measurements 100mil jumper wire soldered to a pad on the X4R-SB. See this [pdf](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/docs/X4R-X4RSB.pdf) for more information. A custom mounting plate will be used interface between the airframe and the receiver via double sided foam tape.
+The [FrSky X4R-SB Radio Receiver](http://goo.gl/3LJIN5) can provide RX RSSI measurements 100mil jumper wire soldered to a pad on the X4R-SB. See this [pdf](https://github.com/rocket-drone/rocket-drone.github.io/blob/master/docs/X4R-X4RSB.pdf) for more information. A custom mounting plate will be used interface between the airframe and the receiver via double sided foam tape.
 
 
 
