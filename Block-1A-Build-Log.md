@@ -12,7 +12,7 @@ First up is the Power Subsystem...
 
 ### Wiring up the Power Subsystem 
 
-Since this is first of at least 5 builds of the [Rocket Drone Project](https://github.com/rocket-drone/rocket-drone.github.io/wiki], the power subsystem will be built using bullet connectors for power distribution, this will allow easy replacement various components.  Due to conductivity for the carbon fiber airframe and a mismatch between the standardized 36x36mm electronics boards, plastic gift cards will be used for various custom mounting solutions. 
+Since this is first of at least 5 builds of the [Rocket Drone Project](https://github.com/rocket-drone/rocket-drone.github.io/wiki), the power subsystem will be built using bullet connectors for power distribution, this will allow easy replacement various components.  Due to conductivity for the carbon fiber airframe and a mismatch between the standardized 36x36mm electronics boards, plastic gift cards will be used for various custom mounting solutions. 
 
 > A special shout-out to Ed of [Experimental Airlines](https://goo.gl/3ZPcft) for demonstrating the incredible usefulness of the ubiquitous gift card. Ed has made scratch building both accessible and the art of the doable.
 
@@ -101,7 +101,7 @@ Next up is the Flight Control and Telemetry subsystems. The [PixRacer Flight Con
 
 The [FrSky X4R-SB Radio Receiver](http://goo.gl/3LJIN5) can provide RX RSSI measurements 100mil jumper wire soldered to a pad on the X4R-SB. See this [pdf](https://github.com/rocket-drone/rocket-drone.github.io/blob/master/docs/X4R-X4RSB.pdf) for more information. A custom mounting plate will be used interface between the airframe and the receiver via double sided foam tape.
 
-
+The PixRacer switch and buzz will mounted to the rear of airframe using a custom plate made 
 
 https://goo.gl/aXFwDQ  
 
