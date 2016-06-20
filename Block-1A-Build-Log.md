@@ -105,13 +105,14 @@ The [FrSky X4R-SB Radio Receiver](http://goo.gl/3LJIN5) can provide RX RSSI meas
 
 A custom cable S.Port cable must be assembled with the following pinout:
 
-| PixRacer FrSky Port | X4R-SB S.PORT | Comments   |
-| =================== | ============= | =========  |
+| PixRacer FrSky Port | X4R-SB S.PORT | Connection |
+| ------------------- | ------------- | ---------  |
 |                 VCC | +             | No Connect |
 |                 GND | -             | Connect    |
 |                 TX  | S.Port        | Connect    |
 |                 RX  | S.Port        | Connect    |
 |                     | AIN           | No Connect |
+
 
 The PixRacer switch and buzz will mounted to the rear of airframe using a custom plate and zip ties.
 
