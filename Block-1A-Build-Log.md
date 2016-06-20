@@ -150,13 +150,13 @@ The [Telemetry Transceiver](http://goo.gl/T29Mhe) will be mounted on the top-sid
 
 4. Carefully remove paper from X4B-SR receiver.  Cut jumper wire to wrap down the long side to the receiver.
 
-5. Strip and tin the cut end of the jumper wire. Solder to the RSSI pad of the X4R-SB. Replace receiver paper wrapper.
+5. Strip and tin the cut end of the jumper wire. Solder to the RSSI pad of the X4R-SB.
 
 6. Strip and tin PixRacer 150mm OSD Cable, remove AIN and + pin from the FrSky S.Port Cable. Solder cable wires per table above.  Cover with heat shrink tubing. Sorry no pictures.
 
    ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-8.jpg)
 
-7. Cut out custom mounting plate for the X4B-SR. Zip tie receiver to the plate.
+7. Cut out custom mounting plate for the X4B-SR. Attach custom telemetry cable and zip tie receiver to the plate.
 
 8. Cut out custom mounting plate for this PixRacer Buzzer and Switch cable. Attach the cable and loosely zip the ties
 
