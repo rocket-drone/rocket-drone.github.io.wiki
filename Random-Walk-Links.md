@@ -7,3 +7,5 @@ https://quadcopterproject.wordpress.com/
 http://wp.doc.ic.ac.uk/thefutureofslam/programme/
 
 http://www.cncmadness.com/cncmadness.html
+
+http://www.mathworks.com/help/aeroblks/examples/quadcopter-project.html
