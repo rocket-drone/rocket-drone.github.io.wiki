@@ -1,4 +1,4 @@
-### [Lumenier Danaus Airframe](http://goo.gl/k1WsEN) Build Layout
+### [Lumenier Danaus Airframe Build Layout](http://goo.gl/k1WsEN) 
 
 <a href="https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/lumenier-danaus-front.jpg"><img src ="https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/lumenier-danaus-front.jpg" height="400" width="400" /></a>
 
@@ -162,6 +162,12 @@ The [Telemetry Transceiver](http://goo.gl/T29Mhe) will be mounted on the top-sid
 
    ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-9.jpg)
 
+### Integrate Electronics on to Airframe
+
+
+#### Parts and Supplies
+
+#### Steps
 
 ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-10.jpg)
 
