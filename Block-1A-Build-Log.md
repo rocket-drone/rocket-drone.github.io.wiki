@@ -125,7 +125,6 @@ The [Telemetry Transceiver](http://goo.gl/T29Mhe) will be mounted on the top-sid
 * 1 x [8GB Micro SDHC Card](https://goo.gl/Uht4ad)
 * 1 x [MAVESP8266 WIFI ADAPTOR](http://goo.gl/jBwDSS)
 * 1 x [FrSky X4R-SB](http://goo.gl/a5qUt6)
-* 1 x [HolyBro Telemetry Transceiver 500mW 913MHZ](http://goo.gl/3LJIN5)
 * 1 x [PixRacer 150mm OSD Cable GH(4) TO (SEPARATE 2.54MM FEMALES)](http://goo.gl/Hv4nK1)
 * 1 x [FrSky S.Port Cable](http://goo.gl/a5qUt6)
 * 1 x [PixRacer Buzzer/Switch Cable](http://goo.gl/Iz7MNA)
@@ -136,7 +135,6 @@ The [Telemetry Transceiver](http://goo.gl/T29Mhe) will be mounted on the top-sid
 * 2 x [36x5mm Kyosho Zeal Strips](https://goo.gl/FzY6tg)
 * 1 x [Breadboard Jumper Wire Male/Male](https://goo.gl/3YtNlS)
 * 2 x [4" Plastic Cable Zip Tie](https://goo.gl/Od7vtP)
-* [Scotch Extreme Mounting Tape](https://goo.gl/HI9WVG)
 
 #### Steps
 
@@ -165,7 +163,25 @@ The [Telemetry Transceiver](http://goo.gl/T29Mhe) will be mounted on the top-sid
 ### Integrate Electronics on to Airframe
 
 
+
 #### Parts and Supplies
+
+* 1 x [Danaus Top Cover Plate](http://goo.gl/jXztkQ)
+* 1 x [Danaus Camera Plate (CF)](http://goo.gl/btPYw3)
+* 1 x PixRacer Hardware Assembly
+* 1 x Modified FrSky X4R-SB Receiver Assembly
+* 1 x [HolyBro Telemetry Transceiver 500mW 913MHZ](http://goo.gl/3LJIN5)
+* 1 x PixRacer Buzzer/Switch Assembly
+* 1 x [PixRacer 150mm Power Cable GH(6) TO GH(6)](http://goo.gl/zoYFSR)
+* 1 x [PixRacer 150mm  PPM/SBUS RC Input Cable](http://goo.gl/uO1mFZ)
+* 1 x [PixRacer 150mm GPS Cable For 3DR GPS+MAG](http://goo.gl/uGTJBM)
+* 1 x [45/90 Degree Rx Antenna Tube Mount](http://goo.gl/ihjeUL)
+* 2 x [Gemfan 5x3x3 CW Propellers](http://goo.gl/OGoFR5)
+* 2 x [Gemfan 5x3x3 CCW Propellers](http://goo.gl/OGoFR5)
+* 4 x [M5 Aluminum Low Profile Lock Nut](http://goo.gl/Y6KdoY)
+* 2 x [M3 5mm Button Head Steel Screw](http://goo.gl/88d4Yl)
+* 6 x [4" Plastic Cable Zip Tie](https://goo.gl/Od7vtP)
+* [Scotch Extreme Mounting Tape](https://goo.gl/HI9WVG)
 
 #### Steps
 
