@@ -101,11 +101,25 @@ Next up is the Flight Control and Telemetry subsystems. The [PixRacer Flight Con
 
 The [FrSky X4R-SB Radio Receiver](http://goo.gl/3LJIN5) can provide RX RSSI measurements 100mil jumper wire soldered to a pad on the X4R-SB. See this [pdf](https://github.com/rocket-drone/rocket-drone.github.io/blob/master/docs/X4R-X4RSB.pdf) for more information. A custom mounting plate will be used interface between the airframe and the receiver via double sided foam tape.
 
-The PixRacer switch and buzz will mounted to the rear of airframe using a custom plate made 
+The PixRacer switch and buzz will mounted to the rear of airframe using a custom plate and zip ties.
+
+The [Telemetry Transceiver](http://goo.gl/T29Mhe) will be mounted on the top-side of the airframe using double side foam tape.
 
 https://goo.gl/aXFwDQ  
 
 #### Parts and Supplies
+
+* 1 x [PixRacer](http://goo.gl/QrF1Lz)
+* 1 x [8GB Micro SDHC Card](https://goo.gl/Uht4ad)
+* 1 x [MAVESP8266 WIFI ADAPTOR](http://goo.gl/jBwDSS)
+* 1 x [FrSky X4R-SB](http://goo.gl/a5qUt6)
+* 1 x [HolyBro Telemetry Transceiver 500mW 913MHZ](http://goo.gl/3LJIN5)
+* 1 x [PixRacer Buzzer/Switch Cable](http://goo.gl/Iz7MNA)
+* 4 x [6MM Male/Female Nylon Space M3](https://goo.gl/jolzuT)
+* 4 x [M3 Nylon Nuts](https://goo.gl/jolzuT)
+* 4 x [M3 Nylon Screws](https://goo.gl/jolzuT)
+* 1 x [1x1" Open Cell Weather Stripping](https://goo.gl/aXFwDQ)
+* 1 x [Breadboard Jumper Wire Male/Male](https://goo.gl/3YtNlS)
 
    ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-6.jpg)
 
