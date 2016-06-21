@@ -191,6 +191,11 @@ Time to complete the RD-B1A build.
 1. Thread battery strap into the middle of the airframe bottom plate.
 2. Mount PixRacer Assembly on top-side of the airframe bottom plate centered on 30x30mm M3 holes.
 3. Attach power cable between APC4 and PixRacer.
+
+  ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-11.jpg)
+
+  ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-10.jpg)
+
 4. Create 900Mhz telemetry cable by carefully remove 4 pin DF13 connector from GPS cable by lifting retaining tabs using a sewing pin. Insert wires in the 6 pin DF13 in the matching locations.
 5. Attach telemetry cable to the PixRacer Telemetry Port 1.
 6. Attach the PPM/SBUS RC Input Cable to the RC In Port.
@@ -203,13 +208,13 @@ Time to complete the RD-B1A build.
 13. Attach the PPM/SBUS RC Input Cable X4R-SB S.Bus port and RSSI pin.
 14. Attach the custom FrSky Telemetry cable to the PixRacer FrSky port.
 15. Attach airframe top-plate to bottom-plate with M3 5mm screws (optionally use Loktite).
+16. Cleanup cabling by zip tying cables to frame.  Leave some slack near the PixRacer so not to introduce coupled vibrations.
+  ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-13.jpg)
 16. Balance propellers.
 17. Attach propellers, front left and rear right CW and front right and rear left CCW, using M5 Aluminum Low Profile Lock Nuts.
 
-![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-10.jpg)
 
-![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-11.jpg)
 
-![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-13.jpg)
+
 
 ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-14.jpg)
