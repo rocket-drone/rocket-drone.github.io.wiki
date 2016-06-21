@@ -90,8 +90,7 @@ According to xCalc, the GenFan props offer 10% worse performance than the GWS on
 
 ## Block 1 Integration
 
-* [Ground Station Subsystem Setup](Block 1 Integration Ground Station Subsystem)
-* [Transmitter Setup](Block 1 Integration Transmitter for Manual Flight Operations)
+* [Ground Station Subsystem Setup](Block 1 Integration Ground Station)
 * [Flight Control Stack Configuration](Block 1 Integration Flight Control Stack)
 
 ## Block 1 Test
