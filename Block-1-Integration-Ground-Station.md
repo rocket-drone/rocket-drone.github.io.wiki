@@ -44,10 +44,14 @@ The Block-1 Ground Station is responsible for:
       wget http://downloads-21.open-tx.org/companion/companion21_2.1.8_amd64.deb
       sudo dpkg -i companion21_2.1.8_amd64.deb
       sudo apt-get -f install
+      cp /usr/share/applications/companion21.desktop ~/Desktop
+      chmod ug+x ~/Desktop/companion21.desktop
    ```
 
 6. Install [QGroundControl 2.9.7b AppImage](https://github.com/mavlink/qgroundcontrol/releases/download/v2.9.7b/qgroundcontrol.AppImage)
 
    ```
       wget -P ~/Desktop https://github.com/mavlink/qgroundcontrol/releases/download/v2.9.7b/qgroundcontrol.AppImage
+      chmod ug+x ~/Desktop/qgroundcontrol.AppImage
+      sudo wget -P /usr/share/pixmaps https://raw.githubusercontent.com/mavlink/qgroundcontrol/master/resources/icons/qgroundcontrol.png
    ```
