@@ -167,27 +167,26 @@ Time to complete the RD-B1A build.
 
 #### Parts and Supplies
 
-* 1 x Completed RD-B1A bottom plate airframe with integration Power and Propulsion Subsystems 
-* 1 x [Danaus Top Cover Plate](http://goo.gl/jXztkQ)
-* 1 x [Danaus Camera Plate (CF)](http://goo.gl/btPYw3)
-* 1 x PixRacer Hardware Assembly
-* 1 x Modified FrSky X4R-SB Receiver Assembly
-* 1 x [HolyBro Telemetry Transceiver 500mW 913MHZ](http://goo.gl/3LJIN5)
-* 1 x PixRacer Buzzer/Switch Assembly
-* 1 x [PixRacer 150mm Power Cable GH(6) TO GH(6)](http://goo.gl/zoYFSR)
-* 1 x [PixRacer 150mm  PPM/SBUS RC Input Cable](http://goo.gl/uO1mFZ)
-* 1 x [PixRacer 150mm GPS Cable For 3DR GPS+MAG](http://goo.gl/uGTJBM)
-* 1 x [45/90 Degree Rx Antenna Tube Mount](http://goo.gl/ihjeUL)
-* 1 x [Lumenier Lipo Battery Strap](http://goo.gl/UbsiQo)
-* 2 x [Gemfan 5x3x3 CW Propellers](http://goo.gl/OGoFR5)
-* 2 x [Gemfan 5x3x3 CCW Propellers](http://goo.gl/OGoFR5)
-* 4 x [M5 Aluminum Low Profile Lock Nut](http://goo.gl/Y6KdoY)
-* 2 x [M3 5mm Button Head Steel Screw](http://goo.gl/88d4Yl)
-* 6 x [4" Plastic Cable Zip Tie](https://goo.gl/Od7vtP)
+*  1 x Completed RD-B1A bottom plate airframe with integration Power and Propulsion Subsystems 
+*  1 x [Danaus Top Cover Plate](http://goo.gl/jXztkQ)
+*  1 x [Danaus Camera Plate (CF)](http://goo.gl/btPYw3)
+*  1 x PixRacer Hardware Assembly
+*  1 x Modified FrSky X4R-SB Receiver Assembly
+*  1 x [HolyBro Telemetry Transceiver 500mW 913MHZ](http://goo.gl/3LJIN5)
+*  1 x PixRacer Buzzer/Switch Assembly
+*  1 x [PixRacer 150mm Power Cable GH(6) TO GH(6)](http://goo.gl/zoYFSR)
+*  1 x [PixRacer 150mm  PPM/SBUS RC Input Cable](http://goo.gl/uO1mFZ)
+*  1 x [PixRacer 150mm GPS Cable For 3DR GPS+MAG](http://goo.gl/uGTJBM)
+*  1 x [45/90 Degree Rx Antenna Tube Mount](http://goo.gl/ihjeUL)
+*  1 x [Lumenier Lipo Battery Strap](http://goo.gl/UbsiQo)
+*  2 x [Gemfan 5x3x3 CW Propellers](http://goo.gl/OGoFR5)
+*  2 x [Gemfan 5x3x3 CCW Propellers](http://goo.gl/OGoFR5)
+*  4 x [M5 Aluminum Low Profile Lock Nut](http://goo.gl/Y6KdoY)
+* 20 x [M3 5mm Button Head Steel Screw](http://goo.gl/88d4Yl)
+*  6 x [4" Plastic Cable Zip Tie](https://goo.gl/Od7vtP)
 * [Scotch Extreme Mounting Tape](https://goo.gl/HI9WVG)
 
 #### Steps
-
 
 1. Thread battery strap into the middle of the airframe bottom plate.
 2. Mount PixRacer Assembly on top-side of the airframe bottom plate centered on 30x30mm M3 holes.
@@ -197,12 +196,15 @@ Time to complete the RD-B1A build.
 6. Attach the PPM/SBUS RC Input Cable to the RC In Port.
 7. Attach ESC PWM control lines to the PixRacer PWM output pins. Front right ESC to channel 1, back left to channel 2, front left to channel 3 and back right to channel 4. 
 8. Mount the PixRacer Buzzer/Switch Assembly on the rear M3 aluminum standoffs
-8. Mount the Telemetry Transceiver to back top-side of the airframe top plate with double-sided mounting tape.
-9. Mount the FrSky X4R-SB receiver to the front bottom-side of the airframe with doubled-sided mounting tape.
-10. Mount the RX Antenna Tube Mount to the front top-side of the airframe top plate with double-side mount tape. Thread the X4R-SB antennas into the mounting tubes.
-11. Attach telemetry cable Telemetry Transceiver.
-12. Attach the PPM/SBUS RC Input Cable X4R-SB S.Bus port, RSSI pin.
-13. Attach the custom FrSky Telemetry cable to the PixRacer FrSky port.
+9. Mount the Telemetry Transceiver to back top-side of the airframe top plate with double-sided mounting tape.
+10. Mount the FrSky X4R-SB receiver to the front bottom-side of the airframe with doubled-sided mounting tape.
+11. Mount the RX Antenna Tube Mount to the front top-side of the airframe top plate with double-side mount tape. Thread the X4R-SB antennas into the mounting tubes.
+12. Attach telemetry cable Telemetry Transceiver.
+13. Attach the PPM/SBUS RC Input Cable X4R-SB S.Bus port and RSSI pin.
+14. Attach the custom FrSky Telemetry cable to the PixRacer FrSky port.
+15. Attach airframe top-plate to bottom-plate with M3 5mm screws (optionally use Loktite).
+16. Balance propellers.
+17. Attach propellers, front left and rear right CW and front right and rear left CCW, using M5 Aluminum Low Profile Lock Nuts.
 
 ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-10.jpg)
 
