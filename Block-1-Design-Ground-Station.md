@@ -20,7 +20,6 @@ The Ground Station will consist of the following hardware:
 
 * [VMWare Fusion V8](https://www.vmware.com/products/fusion)
 * [Ubuntu 14.04 TLS](http://releases.ubuntu.com/14.04)
-* [ROS Jade Turtle](http://wiki.ros.org/ROS/Installation)
 * [OpenTx 2.1](http://www.open-tx.org)
 * [QGroundControl](http://qgroundcontrol.org)*
 * [APM Planner 2](http://ardupilot.org/planner2/index.html)*
