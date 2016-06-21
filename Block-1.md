@@ -46,13 +46,39 @@ RD-B1A Specification:
 | Thrust-Weight    |	     2.2:1 |
 | Cost             |       $887.89 |
 
-[RD-B1A Bill of Materials](https://docs.google.com/spreadsheets/d/1FR3SSG-H6-r_aoeqVhEwChRpdyFCJUtW9kOQEn3YhDU/edit?usp=sharing)
+[Budgetary RD-B1A Bill of Materials](https://docs.google.com/spreadsheets/d/1FR3SSG-H6-r_aoeqVhEwChRpdyFCJUtW9kOQEn3YhDU/edit?usp=sharing)
 
-[xCalc Model Setup](http://www.ecalc.ch/xcoptercalc.php?ecalc&lang=en&cooling=good&rotornumber=4&config=flat&frame=250&tiltlimit=90&weight=208&calc=sum&elevation=500&airtemp=25&qnh=1013&batteries=0&battcap=3500&battri=0.0052&battv=3.7&battccont=30&battcmax=60&battweight=70.25&chargestate=0&s=3&p=1&battdisc=0.85&esc=0&esccont=20&escmax=30&escri=0.01&escweight=8&motor=lumenier&accweight=25&type=101|rx1806-14**&gear=1&propeller=gws&diameter=5&pitch=3&blades=3&project=RD-B1A)
+[Design xCalc Model Setup](http://goo.gl/LYGa4M)
 
 ## Block 1 Build
 
-* [Block 1A Build Log](Block 1A Build Log)
+A complete BOM for building the RD-B1A aircraft and a build can be found here:
+
+* [Build RD-B1A Bill of Materials](https://docs.google.com/spreadsheets/d/1JH7qyUzvvCGVKN6KcFoJgT51YJCWoA5yxYiKdsoCjgg/edit?usp=sharing)
+* [RD-B1A Build Log](Block 1A Build Log)
+
+During the RD-B1A build-out an interface mismatch between the between the [Lumenier RX1806-14 2300Kv Motors](http://goo.gl/aWV0FK) and the [GWS 5x3x3 Propellers](http://goo.gl/4JrqYV) was discovered.  The RX1806-14 have an integrated M5 propeller mount while the GWS props have an M3 hub.  There are three choices to resolve this problem:
+
+1. Choose different motors.
+2. Choose different propellers.
+3. Modify existing propellers to fix the M5 mount. 
+
+Option 1 and 2 will affect the designed performance while option 3 has the potential to weaken the motor/prop interface when reducing the prop hub material by 2mm. The [Gemfan 5x3x3 Propellers](http://goo.gl/OGoFR5) is one of the recommended propellors for the Danaus airframe and we will use these instead.
+
+The completed RD-B1A as an AUW of 650-653g, depending the variance in battery weight, 9.4% increase in AUW over the design specification. This weight increase can be attributed to cabling, mounting and other build techniques not accounted for during the design.
+
+Running an [xCalc Model Analysis](http://goo.gl/PPzRaH) on the as-built RD-B1A aircraft produces the following performance specifications:
+
+| Parameter        |   Design | As Built | Variance % |
+| ---------------- | --------:| --------:| ----------:|
+| AUW (g)          |      597 |      653 |        9.3 |
+| Hover Time (min) |     17.2 |     12.9 |      -25.0 |
+| Max Speed (km/h) |       57 |       51 |      -10.5 |
+| Climb Rate (m/s) |      9.8 |      7.6 |      -22.4 |
+| Thrust-Weight    |    2.2:1 |    1.8:1 |      -18.1 |
+
+
+
 
 ## Block 1 Integration
 
