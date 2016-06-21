@@ -162,8 +162,7 @@ The [Telemetry Transceiver](http://goo.gl/T29Mhe) will be mounted on the top-sid
 
 ### Integrate Airframe
 
-Time to complete the RD-B1A build.  
-
+Time to complete the RD-B1A build.  The interface between the [Lumenier RX1806-14 2300Kv Motor](http://goo.gl/aWV0FK) and the [GWS 5x3x3 Propellers](http://goo.gl/4JrqYV) wrong.  The RX1806-14 have an integrated M5 propeller mount while the GWS props have an M3 hub.  Using [Gemfan 5x3x3 Propellers](http://goo.gl/OGoFR5) instead.
 
 #### Parts and Supplies
 
