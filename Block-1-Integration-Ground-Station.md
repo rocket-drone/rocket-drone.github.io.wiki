@@ -31,9 +31,10 @@ The Block-1 Ground Station is responsible for:
       sudo apt-get --purge remove modemmanager
   ```
 
-4. Add user to dialup group and reboot
+4. Add user to dialup group, add local bin and icon directories and reboot
 
    ```
+      mkdir ~/bin ~/.icons
       sudo adduser $USER dialout 
       sudo reboot
    ```
@@ -51,7 +52,8 @@ The Block-1 Ground Station is responsible for:
 6. Install [QGroundControl 2.9.7b AppImage](https://github.com/mavlink/qgroundcontrol/releases/download/v2.9.7b/qgroundcontrol.AppImage)
 
    ```
-      wget -P ~/Desktop https://github.com/mavlink/qgroundcontrol/releases/download/v2.9.7b/qgroundcontrol.AppImage
-      chmod ug+x ~/Desktop/qgroundcontrol.AppImage
-      sudo wget -P /usr/share/pixmaps https://raw.githubusercontent.com/mavlink/qgroundcontrol/master/resources/icons/qgroundcontrol.png
+      wget -P ~/bin https://github.com/mavlink/qgroundcontrol/releases/download/v2.9.7b/qgroundcontrol.AppImage
+      wget -P ~/Desktop https://raw.githubusercontent.com/rocket-drone/flight-stack/master/project/qgroundcontrol.desktop
+      chmod ug+x ~/bin/qgroundcontrol.AppImage
+      sudo wget -P ~/.icons https://media.githubusercontent.com/media/rocket-drone/flight-stack/master/project/qgroundcontrol.png 
    ```
