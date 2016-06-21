@@ -77,8 +77,16 @@ Running an [xCalc Model Analysis](http://goo.gl/PPzRaH) on the as-built RD-B1A a
 | Climb Rate (m/s) |      9.8 |      7.6 |      -22.4 |
 | Thrust-Weight    |    2.2:1 |    1.8:1 |      -18.1 |
 
+Hmm, this sucks... The 9.3% increase in weight and the move to GemFan props results in an 25% decrease in the critical Block-1A metric: Hover Time. A comparison between the GWS and GenFan props with an AUW of 653g provide these results
 
+| Parameter        |      GWS |   GemFan | Variance % |
+| ---------------- | --------:| --------:| ----------:|
+| Hover Time (min) |     15.0 |     12.9 |      -14.0 |
+| Max Speed (km/h) |       55 |       51 |       -7.2 |
+| Climb Rate (m/s) |      8.8 |      7.6 |      -13.6 |
+| Thrust-Weight    |    2.0:1 |    1.8:1 |      -10.0 |
 
+According to xCalc, the GenFan props offer 10% worse performance than the GWS ones. In [[Block 2]], the motors will replaced with [KDEDirect KDE1806XF-2350](https://www.kdedirect.com/products/kde1806xf-2350) which have M4 motor mounts.  An attempt to expand the GWS hub diameter from 3MM to 4MM will be made.
 
 ## Block 1 Integration
 
