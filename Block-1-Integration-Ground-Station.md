@@ -39,3 +39,15 @@ The Block-1 Ground Station is responsible for:
    ```
 
 5. Install [OpenTx Companion 2.1.8](http://downloads-21.open-tx.org/companion/companion21_2.1.8_amd64.deb)
+
+   ```
+      wget http://downloads-21.open-tx.org/companion/companion21_2.1.8_amd64.deb
+      sudo dpkg -i companion21_2.1.8_amd64.deb
+      sudo apt-get -f install
+   ```
+
+6. Install [QGroundControl 2.9.7b AppImage](https://github.com/mavlink/qgroundcontrol/releases/download/v2.9.7b/qgroundcontrol.AppImage)
+
+   ```
+      wget -P ~/Desktop https://github.com/mavlink/qgroundcontrol/releases/download/v2.9.7b/qgroundcontrol.AppImage
+   ```
