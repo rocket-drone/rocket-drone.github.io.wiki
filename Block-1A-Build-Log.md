@@ -208,7 +208,7 @@ Time to complete the RD-B1A build.
 
 8. Mount the PixRacer Buzzer/Switch Assembly on the rear M3 aluminum standoffs
 
-![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-19.jpg)
+   ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-18.jpg)
 
 9. Mount the Telemetry Transceiver to back top-side of the airframe top plate with double-sided mounting tape.
 
@@ -232,4 +232,4 @@ Time to complete the RD-B1A build.
 
 17. Attach propellers, front left and rear right CW and front right and rear left CCW, using M5 Aluminum Low Profile Lock Nuts.
 
-![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-19.jpg)
+   ![](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/rd-b1a-build/rd-b1a-19.jpg)
