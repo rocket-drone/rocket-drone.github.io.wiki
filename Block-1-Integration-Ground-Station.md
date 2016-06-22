@@ -65,5 +65,5 @@ The Block-1 Ground Station is responsible for:
       wget -P ~/bin https://github.com/mavlink/qgroundcontrol/releases/download/v2.9.7b/qgroundcontrol.AppImage
       wget -P ~/Desktop https://raw.githubusercontent.com/rocket-drone/flight-stack/master/project/qgroundcontrol.desktop
       wget -P ~/.icons https://media.githubusercontent.com/media/rocket-drone/flight-stack/master/project/qgroundcontrol.png 
-      chmod ug+x ~/bin/qgroundcontrol.AppImage ~/Desktop/qgroundcontrol.desktop
+      chmod ug+x ~/bin/QGroundControl.AppImage ~/Desktop/qgroundcontrol.desktop
    ```
