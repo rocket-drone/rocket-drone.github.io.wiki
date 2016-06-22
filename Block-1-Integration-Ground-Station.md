@@ -55,7 +55,9 @@ The Block-1 Ground Station is responsible for:
       wget -P ~/Downloads http://firmware.ardupilot.org/Tools/APMPlanner/apm_planner_2.0.20_ubuntu_trusty64.deb
       sudo dpkg -i ~/Downloads/apm_planner_2.0.20_ubuntu_trusty64.deb
       sudo apt-get -f install
-   ```
+      cp /usr/share/applications/apmplanner2.desktop ~/Desktop
+      chmod ug+x ~/Desktop/apmplanner2.desktop
+  ```
 
 7. Install [QGroundControl 2.9.7b AppImage](https://github.com/mavlink/qgroundcontrol/releases/download/v2.9.7b/qgroundcontrol.AppImage)
 
