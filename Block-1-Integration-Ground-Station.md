@@ -52,7 +52,7 @@ The Block-1 Ground Station is responsible for:
 6. Install [APM Planner 2.0.20](http://firmware.ardupilot.org/Tools/APMPlanner/apm_planner_2.0.20_ubuntu_trusty64.deb)
 
    ```
-      wget -P ~/Downloads https://firmware.ardupilot.org/Tools/APMPlanner/apm_planner_2.0.20_ubuntu_trusty64.deb
+      wget -P ~/Downloads http://firmware.ardupilot.org/Tools/APMPlanner/apm_planner_2.0.20_ubuntu_trusty64.deb
       sudo dpkg -i -P ~/Downloads/apm_planner_2.0.20_ubuntu_trusty64.deb
       sudo apt-get -f install
    ```
