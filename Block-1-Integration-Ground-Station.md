@@ -43,7 +43,7 @@ The Block-1 Ground Station is responsible for:
 
    ```
       wget -P ~/Downloads http://downloads-21.open-tx.org/companion/companion21_2.1.8_amd64.deb
-      sudo dpkg -i companion21_2.1.8_amd64.deb
+      sudo dpkg -i ~/Downloads/companion21_2.1.8_amd64.deb
       sudo apt-get -f install
       cp /usr/share/applications/companion21.desktop ~/Desktop
       chmod ug+x ~/Desktop/companion21.desktop
