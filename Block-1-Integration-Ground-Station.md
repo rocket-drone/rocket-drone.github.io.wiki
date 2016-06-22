@@ -49,19 +49,19 @@ The Block-1 Ground Station is responsible for:
       chmod ug+x ~/Desktop/companion21.desktop
    ```
 
-6. Install [QGroundControl 2.9.7b AppImage](https://github.com/mavlink/qgroundcontrol/releases/download/v2.9.7b/qgroundcontrol.AppImage)
+6. Install [APM Planner 2.0.20](http://firmware.ardupilot.org/Tools/APMPlanner/apm_planner_2.0.20_ubuntu_trusty64.deb)
+
+   ```
+      wget -P ~/Downloads ://firmware.ardupilot.org/Tools/APMPlanner/apm_planner_2.0.20_ubuntu_trusty64.deb
+      sudo dpkg -i -P ~/Downloads/apm_planner_2.0.20_ubuntu_trusty64.deb
+      sudo apt-get -f install
+   ```
+
+7. Install [QGroundControl 2.9.7b AppImage](https://github.com/mavlink/qgroundcontrol/releases/download/v2.9.7b/qgroundcontrol.AppImage)
 
    ```
       wget -P ~/bin https://github.com/mavlink/qgroundcontrol/releases/download/v2.9.7b/qgroundcontrol.AppImage
       wget -P ~/Desktop https://raw.githubusercontent.com/rocket-drone/flight-stack/master/project/qgroundcontrol.desktop
       wget -P ~/.icons https://media.githubusercontent.com/media/rocket-drone/flight-stack/master/project/qgroundcontrol.png 
       chmod ug+x ~/bin/qgroundcontrol.AppImage ~/Desktop/qgroundcontrol.desktop
-   ```
-
-7. Install [APM Planner 2.0.20](http://firmware.ardupilot.org/Tools/APMPlanner/apm_planner_2.0.20_ubuntu_trusty64.deb)
-
-   ```
-      wget http://firmware.ardupilot.org/Tools/APMPlanner/apm_planner_2.0.20_ubuntu_trusty64.deb
-      sudo dpkg -i ./apm_planner_2.0.20_ubuntu_trusty64.deb
-      sudo apt-get -f install
    ```
