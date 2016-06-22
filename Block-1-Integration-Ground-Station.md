@@ -57,3 +57,11 @@ The Block-1 Ground Station is responsible for:
       chmod ug+x ~/bin/qgroundcontrol.AppImage ~/Desktop/qgroundcontrol.desktop
       wget -P ~/.icons https://media.githubusercontent.com/media/rocket-drone/flight-stack/master/project/qgroundcontrol.png 
    ```
+
+7. Install [APM Planner 2.0.20](http://firmware.ardupilot.org/Tools/APMPlanner/apm_planner_2.0.20_ubuntu_trusty64.deb)
+
+   ```
+      wget http://firmware.ardupilot.org/Tools/APMPlanner/apm_planner_2.0.20_ubuntu_trusty64.deb
+      sudo dpkg -i ./apm_planner_2.0.20_ubuntu_trusty64.deb
+      sudo apt-get -f install
+   ```
