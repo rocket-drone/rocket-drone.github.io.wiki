@@ -23,6 +23,7 @@ RB-B1A testing will determine baseline:
 * Minimum Flight Weight (MFW): including Propulsion, Flight Control and Telemetry.
 * Flight Control Tuning: Proportional, Integral, Derivative Gain set-up.
 * Max Hover Time: Accuracy limited by manual flight control.
+* Vibration Analysis in Hover Flight.
 
 ## Block 1 Design
 
