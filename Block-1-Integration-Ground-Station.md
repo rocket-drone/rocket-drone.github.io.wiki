@@ -47,7 +47,6 @@ along with the a motor kill switch for safety.
 
 ##### Switch and Channel Mapping
  
-#####   
 ##### Firmware Update
 
 ##### Potentiometer Calibration
