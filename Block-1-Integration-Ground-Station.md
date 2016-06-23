@@ -40,5 +40,7 @@ The [[Block 1 Test Plan]] calls for two flight modes:
   * Altitude Hold 
 
 along with the a motor kill switch.
+https://www.youtube.com/watch?v=5z0zuwicZh8
 
+[![ArduCopter Trimming](http://img.youtube.com/vi/5z0zuwicZh8/0.jpg)](https://www.youtube.com/watch?v=5z0zuwicZh8)
 
