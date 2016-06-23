@@ -16,6 +16,7 @@ The Block-1 Ground Station is responsible for:
 * 1 x [Holybro Radio Telemetry Transceiver 500mW 913MHZ](http://www.holybro.com/product/15)
 * 1 x USB 2.0 Type A to Mini B Cable
 * 2 x USB 2.0 Type A to Mico B Cable
+* 1 x USB 2.0 Unpowered Hub
 
 ### Installation
 
