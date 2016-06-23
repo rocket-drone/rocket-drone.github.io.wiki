@@ -34,7 +34,11 @@ To reduce reduce risk, both Mac OS X 10.11 and Ubuntu 16.04 LTS will be configur
 
 ### Transmitter Setup
 
-The [[Block 1 Test Plan]] calls for two flight modes:
+The [[Block 1 Test Plan]] calls for two flight modes: 
 
-1. Stabilized:  Roll
-2. Altitude Hold:  
+  * Stabilized
+  * Altitude Hold 
+
+along with the a motor kill switch.
+
+
