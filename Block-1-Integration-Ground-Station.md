@@ -9,14 +9,11 @@ The Block-1 Ground Station is responsible for:
 * Manual Flight Operations (MFO)
 * Emergency Fail-Safe Operations (EFSO)
 
-The Block-1 Ground Station will consist of
+The Block-1 Ground Station Subsystem will consist of
 
 * [OpenTx Companion v2.1.8](http://www.open-tx.org)
 * [APM Planner 2 v2.0.20](http://www.ardupilot.org/planner2)
 * [QGroundControl 2.9.7b](http://qgroundcontrol.org/users/start)
-
-### Required Hardware
-
 * 1 x [MacBook Air Laptop or equivalent](https://www.apple.com/macbook-air/specs.html)
 * 1 x [Taranis X9D Plus](http://www.frsky-rc.com/product/pro.php?pro_id=137)
 * 1 x [Holybro Radio Telemetry Transceiver 500mW 913MHZ](http://www.holybro.com/product/15)
@@ -25,8 +22,6 @@ The Block-1 Ground Station will consist of
 * 1 x USB 2.0 Unpowered Hub
 
 ### Installation
-
-
 
 [Linux Installation](Block 1 Integration Ground Station Linux)
 
