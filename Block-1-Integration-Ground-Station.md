@@ -9,6 +9,12 @@ The Block-1 Ground Station is responsible for:
 * Manual Flight Operations (MFO)
 * Emergency Fail-Safe Operations (EFSO)
 
+The Block-1 Ground Station will consist of
+
+* [OpenTx Companion v2.1.8](http://www.open-tx.org)
+* [APM Planner 2 v2.0.20](http://www.ardupilot.org/planner2)
+* [QGroundControl 2.9.7b](http://qgroundcontrol.org/users/start)
+
 ### Required Hardware
 
 * 1 x [MacBook Air Laptop or equivalent](https://www.apple.com/macbook-air/specs.html)
@@ -20,7 +26,7 @@ The Block-1 Ground Station is responsible for:
 
 ### Installation
 
-To reduce risk the Block-1 Ground Station will be installed on both Mac OS X 10.11 and Ubuntu 16.04 TLS.
+
 
 [Linux Installation](Block 1 Integration Ground Station Linux)
 
