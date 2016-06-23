@@ -51,9 +51,6 @@ RD-B1A Specification:
 
 [Design xCalc Model Setup](http://goo.gl/LYGa4M)
 
-## Block 1 Test Plan
-
-
 ## Block 1 Build
 
 A complete BOM for building the RD-B1A aircraft and a build can be found here:
@@ -98,3 +95,5 @@ According to xCalc, the GenFan props offer 10% worse performance than the GWS on
 * [Flight Control Stack Configuration](Block 1 Integration Flight Control)
 
 ## Block 1 Test
+
+[Test Plan](Block 1 Test Plan)
