@@ -14,6 +14,7 @@ To build a small, agile platform for experimenting with autonomous indoor/outdoo
 
 The Block-1 aircraft designated RB-B1A be used as a platform for integrating airframe, propulsion, flight control and telemetry subsystems.  Key focus areas are:
 
+* Aircraft Flight Control Stack Analysis
 * Airframe to subsystem interfaces (i.e. build techniques)
 * Aircraft to Manual Flight Control integration (Transmitter Set-up)
 * Aircraft to Ground Station Integration (PC Telemetry Collection)
@@ -49,6 +50,9 @@ RD-B1A Specification:
 [Budgetary RD-B1A Bill of Materials](https://docs.google.com/spreadsheets/d/1FR3SSG-H6-r_aoeqVhEwChRpdyFCJUtW9kOQEn3YhDU/edit?usp=sharing)
 
 [Design xCalc Model Setup](http://goo.gl/LYGa4M)
+
+## Block 1 Test Plan
+
 
 ## Block 1 Build
 
