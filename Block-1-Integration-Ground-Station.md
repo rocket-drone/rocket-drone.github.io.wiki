@@ -23,6 +23,6 @@ The Block-1 Ground Station Subsystem will consist of
 
 ### Installation
 
-[Linux Installation](Block 1 Integration Ground Station Linux)
+  [Linux Installation](Block 1 Integration Ground Station Linux)
 
-[Mac OS X Installation](Block 1 Integration Ground Station Mac OS X)
+  [Mac OS X Installation](Block 1 Integration Ground Station Mac OS X)
