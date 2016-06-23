@@ -19,10 +19,17 @@ The Block-1 Ground Station Subsystem will consist of
 * 1 x [Holybro Radio Telemetry Transceiver 500mW 913MHZ](http://www.holybro.com/product/15)
 * 1 x USB 2.0 Type A to Mini B Cable
 * 2 x USB 2.0 Type A to Mico B Cable
-* 1 x USB 2.0 Unpowered Hub
+* 1 x USB 2.0 Powered Hub
+* 1 x [5V Battery Pack](http://www.amazon.com)
+* 1 x [Hard Shell Case](http://www.amazon.com)
+* 
 
+To reduce risk
 ### Installation
 
   [Linux Installation](Block 1 Integration Ground Station Linux)
 
   [Mac OS X Installation](Block 1 Integration Ground Station Mac OS X)
+
+### Transmitter Setup
+
