@@ -34,13 +34,22 @@ To reduce reduce risk, both Mac OS X 10.11 and Ubuntu 16.04 LTS will be configur
 
 ### Transmitter Setup
 
+The [Taranis X9D Plus](http://www.frsky-rc.com/product/pro.php?pro_id=137) is a Mode 2 transmitter with 6 three position switches, 1 two position switch and 1 monetary switch along with four sliding potentiometers.
+
 The [[Block 1 Test Plan]] calls for two flight modes: 
 
   * Stabilized
   * Altitude Hold 
 
-along with the a motor kill switch.
-https://www.youtube.com/watch?v=5z0zuwicZh8
+along with the a motor kill switch for safety.
 
-[![ArduCopter Trimming](http://img.youtube.com/vi/5z0zuwicZh8/0.jpg)](https://www.youtube.com/watch?v=5z0zuwicZh8)
+##### General Radio Setup
 
+##### Switch and Channel Mapping
+ 
+#####   
+##### Firmware Update
+
+##### Potentiometer Calibration
+
+[![ArduCopter Trimming](http://img.youtube.com/vi/5z0zuwicZh8/default.jpg)](https://www.youtube.com/watch?v=5z0zuwicZh8)
