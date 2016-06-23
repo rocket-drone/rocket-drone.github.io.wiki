@@ -22,9 +22,10 @@ The Block-1 Ground Station Subsystem will consist of
 * 1 x USB 2.0 Powered Hub
 * 1 x [5V Battery Pack](http://www.amazon.com)
 * 1 x [Hard Shell Case](http://www.amazon.com)
-* 
+* [Scotch Extreme Mounting Tape](https://goo.gl/HI9WVG)
 
-To reduce risk
+To reduce reduce risk, both Mac OS X 10.11 and Ubuntu 16.04 LTS will be configured.
+
 ### Installation
 
   [Linux Installation](Block 1 Integration Ground Station Linux)
@@ -32,4 +33,3 @@ To reduce risk
   [Mac OS X Installation](Block 1 Integration Ground Station Mac OS X)
 
 ### Transmitter Setup
-
