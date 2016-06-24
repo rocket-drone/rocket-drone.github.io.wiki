@@ -56,6 +56,7 @@ Addition information is available:
 
 ### Transmitter Setup
 
+##### Design
 The [[Block 1 Test Plan]] calls for two flight modes: 
 
   * Stabilized
@@ -76,7 +77,8 @@ To simplified pilot training, the transmitter setup will strive use the same lay
 |       6 |   SF    |    v     | Motor Kill Switch    |
 |       7 |   SC    |    -     | ArduCopter Save Trim |
 
-
+Due to lack of accurate/complete documentation for either [ArduCopter](http://ardupilot.org/copter/docs/common-frsky-telemetry.html) or the [PX4](https://pixhawk.org/peripherals/telemetry/frsky) FrSky Telemetry setup, telemetry configuration will be differed until integration of the Flight Control Stack with the Ground Control Station where the OpenTx Telemetry Detect Sensor functionality can be used.
+ 
 This following section will generally follow the OpenTx Companion GUI Layout.
 
 ##### Firmware Update
