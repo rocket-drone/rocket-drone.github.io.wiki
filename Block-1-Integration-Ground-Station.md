@@ -78,12 +78,29 @@ To simplified pilot training, the transmitter setup will strive use the same lay
 |       7 |   SC    |    -     | ArduCopter Save Trim |
 
 Due to lack of accurate/complete documentation for either [ArduCopter](http://ardupilot.org/copter/docs/common-frsky-telemetry.html) or the [PX4](https://pixhawk.org/peripherals/telemetry/frsky) FrSky Telemetry setup, telemetry configuration will be differed until integration of the Flight Control Stack with the Ground Control Station where the OpenTx Telemetry Detect Sensor functionality can be used.
- 
+
 This following section will generally follow the OpenTx Companion GUI Layout.
 
-##### Firmware Update
+##### Initial Transmitter Setup
 
-##### Potentiometer Calibration
+1. Reset Transmitter
+2. Calibrate Stick and Potentiometers
+
+##### Initial OpenTX Companion Setup
+
+1. Create OpenTx Companion directory structure
+
+   ```
+      mkdir -p ~/Flight-Stack/taranis/sd-card
+      mkdir -p ~/Flight-Stack/taranis/backup
+      mkdir -p ~/Flight-Stack/taranis/downloads
+      wget -P ~/Flight-Stack/taranis/downloads https://github.com/rocket-drone/flight-stack/raw/master/3dr-party/OpenTX-2.1-Amber-Sounds.zip
+      wget -P ~/Fligt-Stack/taranis/downloads https://github.com/rocket-drone/flight-stack/raw/master/3dr-party/SD-Card-Contents%E2%80%93Taranis-X9D.zip
+
+
+
+
+
 
 ##### General Radio Setup
 
