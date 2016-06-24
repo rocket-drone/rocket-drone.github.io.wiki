@@ -24,6 +24,14 @@ The Block-1 Ground Station Subsystem will consist of
 * 1 x [Hard Shell Case](http://www.amazon.com)
 * [Scotch Extreme Mounting Tape](https://goo.gl/HI9WVG)
 
+### Ground Station Build
+
+> NEED LAP BUILD INFO
+
+The RD-B1A Taranis transmitter has been modified to include a 6 position rotary switch on the front left of the transmitter using the following instructions:
+
+[![Adding 6 Position Rotary Switch](http://img.youtube.com/vi/TRGZWFTCx4A/0.jpg)](https://www.youtube.com/watch?v=TRGZWFTCx4A)
+
 ### Software Installation
 
 To reduce risk, both Mac OS X 10.11 and Ubuntu 16.04 LTS versions of OpenTx Companion, APM Planner 2 and QGroundControl will be installed:
@@ -45,10 +53,6 @@ Addition information is available:
 * [OpenTx Manual](https://docs.google.com/document/d/1qlh09LzxtpPt7j_aqG8yiOu2yoYMzP9XA-PJA81rDJQ/export?format=pdf)
 * [OpenTx University](http://open-txu.org)
 * [Comprehensive Videos from Painless 360](https://www.youtube.com/watch?v=WpYO7HkjxGQ&list=PLYsWjANuAm4rtLZuLU2eSTc3svqWx-pa1)
-
-The RD-B1A Taranis transmitter has been modified to include a 6 position rotary switch on the front left of the transmitter using the following instructions:
-
-[![Adding 6 Position Rotary Switch](http://img.youtube.com/vi/TRGZWFTCx4A/0.jpg)](https://www.youtube.com/watch?v=TRGZWFTCx4A)
 
 ### Transmitter Setup
 
