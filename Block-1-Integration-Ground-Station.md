@@ -24,23 +24,33 @@ The Block-1 Ground Station Subsystem will consist of
 * 1 x [Hard Shell Case](http://www.amazon.com)
 * [Scotch Extreme Mounting Tape](https://goo.gl/HI9WVG)
 
-To reduce reduce risk, both Mac OS X 10.11 and Ubuntu 16.04 LTS will be configured.
+### Software Installation
 
-### Installation
+To reduce risk, both Mac OS X 10.11 and Ubuntu 16.04 LTS versions of OpenTx Companion, APM Planner 2 and QGroundControl will be installed:
 
   [Linux Installation](Block 1 Integration Ground Station Linux)
 
   [Mac OS X Installation](Block 1 Integration Ground Station Mac OS X)
 
-### Transmitter Setup
+### Taranis X9D Plus Overview
 
 The [Taranis X9D Plus](http://www.frsky-rc.com/product/pro.php?pro_id=137) is a 16 channel, Mode 2 transmitter with 6 three position switches, 1 two position switch and 1 monetary switch along with four sliding potentiometers.
 
-![Trananis X9D Plus Layout](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/Trananis-X9D-Plus.jpg)
+![Taranis X9D Plus Layout](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/Trananis-X9D-Plus.jpg)
 
-The RD-B1A Trananis transmitter has been modified to include a 6 position rotary switch on the front left of the transmitter using the following instructions:
+Addition information is available:
+
+* [FySky Quick Start Guide](https://github.com/rocket-drone/rocket-drone.github.io/raw/master/docs/X9D-Quickstart.pdf)
+* [FrSky Manual](https://github.com/rocket-drone/rocket-drone.github.io/raw/master/docs/X9D-Manual.pdf)
+* [OpenTx Manual](https://docs.google.com/document/d/1qlh09LzxtpPt7j_aqG8yiOu2yoYMzP9XA-PJA81rDJQ/export?format=pdf)
+* [OpenTx University](http://open-txu.org)
+* [Comprehensive Videos from Painless 360](https://www.youtube.com/watch?v=WpYO7HkjxGQ&list=PLYsWjANuAm4rtLZuLU2eSTc3svqWx-pa1)
+
+The RD-B1A Taranis transmitter has been modified to include a 6 position rotary switch on the front left of the transmitter using the following instructions:
 
 [![Adding 6 Position Rotary Switch](http://img.youtube.com/vi/TRGZWFTCx4A/0.jpg)](https://www.youtube.com/watch?v=TRGZWFTCx4A)
+
+### Transmitter Setup
 
 The [[Block 1 Test Plan]] calls for two flight modes: 
 
