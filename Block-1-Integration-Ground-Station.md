@@ -36,20 +36,7 @@ To reduce reduce risk, both Mac OS X 10.11 and Ubuntu 16.04 LTS will be configur
 
 The [Taranis X9D Plus](http://www.frsky-rc.com/product/pro.php?pro_id=137) is a Mode 2 transmitter with 6 three position switches, 1 two position switch and 1 monetary switch along with four sliding potentiometers.
 
-| Switch |    Side     |   Type    |
-|:------:|:-----------:|:---------:|
-|   SA   | Left/Top    | 3 Pos     |
-|   SB   | Left/Top    | 3 Pos     |
-|   SC   | Right/Top   | 3 Pos     |
-|   SD   | Right/Top   | 3 Pos     |
-|   SE   | Left/Front  | 3 Pos     |
-|   SF   | Left/Front  | 2 Pos     |
-|   SG   | Right/Front | 3 Pos     |
-|   SH   | Right/Front | Momentary |
-|   S1   | Left/Top    | Slider    |
-|   S2   | Right/Top   | Slider    |
-|   LS   | Left/Side   | Slider    |
-|   RS   | Right/Side  | Slider    |
+![Trananis X9D Plus Layout](https://media.githubusercontent.com/media/rocket-drone/rocket-drone.github.io/master/images/Trananis-X9D-Plus.jpg)
  
 The [[Block 1 Test Plan]] calls for two flight modes: 
 
