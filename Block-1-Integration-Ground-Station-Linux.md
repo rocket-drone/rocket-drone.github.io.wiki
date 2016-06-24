@@ -2,7 +2,7 @@
 
 1. Install [VMware Fusion 8](http://www.vmware.com/products/fusion/)
 
-2. Install [Linux 14.04 LTS](http://releases.ubuntu.com/14.04/ubuntu-14.04.4-desktop-amd64.iso) in VM with the following machine setting
+2. Install [Linux 16.04 LTS](http://releases.ubuntu.com/16.04/ubuntu-16.04-desktop-amd64.iso) in VM with the following machine setting
    * 2 Cores
    * 2048MB Ram
    * 768MB Shared Graphics Memory
