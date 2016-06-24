@@ -61,8 +61,20 @@ The [[Block 1 Test Plan]] calls for two flight modes:
   * Stabilized
   * Altitude Hold 
 
-along with the a motor kill switch for safety.
+along with the a motor kill switch for safety. 
 
+To simplified pilot training, the transmitter setup will strive use the same layout for both the the [ArduoCopter](http://ardupilot.org/copter/docs/introduction.html) and [PX4 Pro](http://px4.io/user-guide) Flight Control Stacks. The following channel/switch assignments will be used for the Block-1 aircraft:
+
+| Channel | Control | Position | Description          |
+| ------- |:-------:|:--------:|:-------------------- |
+|       1 |   J1    |   N/A    | Roll Command         |
+|       2 |   J2    |   N/A    | Pitch Command        |
+|       3 |   J3    |   N/A    | Throttle Command     |
+|       4 |   J4    |   N/A    | Yaw Command          |
+|       5 |   SG    |    ^     | Stabilize Mode       |
+|         |         |    -     | Altitude Hold        |
+|       6 |   SF    |    v     | Motor Kill Switch    |
+|       7 |   SC    |    -     | ArduCopter Save Trim |
 
 
 This following section will generally follow the OpenTx Companion GUI Layout.
