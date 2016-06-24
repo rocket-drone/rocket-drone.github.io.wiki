@@ -40,7 +40,7 @@ The [Taranis X9D Plus](http://www.frsky-rc.com/product/pro.php?pro_id=137) is a 
 
 The RD-B1A Trananis transmitter has been modified to include a 6 position rotary switch on the front left of the transmitter using the following instructions:
 
-[![Adding 6 Position Rotary Switch](http://img.youtube.com/vi/TRGZWFTCx4A/default.jpg))](https://www.youtube.com/watch?v=TRGZWFTCx4A]
+[![Adding 6 Position Rotary Switch](http://img.youtube.com/vi/TRGZWFTCx4A/0.jpg)](https://www.youtube.com/watch?v=TRGZWFTCx4A)
 
 The [[Block 1 Test Plan]] calls for two flight modes: 
 
