@@ -96,7 +96,7 @@ This following section will generally follow the OpenTx Companion GUI Layout.
       mkdir -p ~/Flight-Stack/taranis/downloads
       wget -P ~/Flight-Stack/taranis/downloads https://github.com/rocket-drone/flight-stack/raw/master/3dr-party/OpenTX-2.1-Amber-Sounds.zip
       wget -P ~/Fligt-Stack/taranis/downloads https://github.com/rocket-drone/flight-stack/raw/master/3dr-party/SD-Card-Contents%E2%80%93Taranis-X9D.zip
-
+   ```
 
 
 
