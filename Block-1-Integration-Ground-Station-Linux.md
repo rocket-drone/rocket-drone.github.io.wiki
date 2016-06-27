@@ -24,7 +24,7 @@
 
    ```
       mkdir ~/bin ~/.icons
-      sudo usermod -a -G $USER dialout 
+      sudo usermod -a -G dialout $USER 
       sudo reboot
    ```
 
